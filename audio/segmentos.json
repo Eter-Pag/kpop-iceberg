@@ -1,0 +1,238 @@
+{
+ "objetivos": {
+  "01-intro": 20,
+  "02-nivel1": 35,
+  "03-nivel2": 33,
+  "04-nivel3": 38,
+  "05-nivel4": 42,
+  "06-nivel5": 39,
+  "07-nivel6": 44,
+  "08-nivel7": 49,
+  "09-nivel8": 45,
+  "10-nivel9": 47
+ },
+ "segmentos": {
+  "02-nivel1": [
+   {
+    "clave": "bts",
+    "duracion": 9.3
+   },
+   {
+    "clave": "blackpink",
+    "duracion": 4.52
+   },
+   {
+    "clave": "twice",
+    "duracion": 2.5
+   },
+   {
+    "clave": "straykids",
+    "duracion": 2.5
+   },
+   {
+    "clave": "seventeen",
+    "duracion": 3.01
+   },
+   {
+    "clave": "psy",
+    "duracion": 13.17
+   }
+  ],
+  "03-nivel2": [
+   {
+    "clave": "aespa",
+    "duracion": 9.37
+   },
+   {
+    "clave": "newjeans",
+    "duracion": 5.3
+   },
+   {
+    "clave": "ive",
+    "duracion": 2.5
+   },
+   {
+    "clave": "lesserafim",
+    "duracion": 3.26
+   },
+   {
+    "clave": "enhypen",
+    "duracion": 2.5
+   },
+   {
+    "clave": "gidle",
+    "duracion": 10.07
+   }
+  ],
+  "04-nivel3": [
+   {
+    "clave": "exo",
+    "duracion": 9.6
+   },
+   {
+    "clave": "redvelvet",
+    "duracion": 3.76
+   },
+   {
+    "clave": "nct",
+    "duracion": 4.59
+   },
+   {
+    "clave": "got7",
+    "duracion": 5.01
+   },
+   {
+    "clave": "mamamoo",
+    "duracion": 3.34
+   },
+   {
+    "clave": "ateez",
+    "duracion": 2.5
+   },
+   {
+    "clave": "babymonster",
+    "duracion": 9.2
+   }
+  ],
+  "05-nivel4": [
+   {
+    "clave": "bigbang",
+    "duracion": 9.38
+   },
+   {
+    "clave": "snsd",
+    "duracion": 6.26
+   },
+   {
+    "clave": "superjunior",
+    "duracion": 2.68
+   },
+   {
+    "clave": "shinee",
+    "duracion": 2.5
+   },
+   {
+    "clave": "2ne1",
+    "duracion": 4.91
+   },
+   {
+    "clave": "wondergirls",
+    "duracion": 4.47
+   },
+   {
+    "clave": "tvxq",
+    "duracion": 2.5
+   },
+   {
+    "clave": "boa",
+    "duracion": 9.3
+   }
+  ],
+  "06-nivel5": [
+   {
+    "clave": "audiciones",
+    "duracion": 14.14
+   },
+   {
+    "clave": "entrenamiento",
+    "duracion": 4.71
+   },
+   {
+    "clave": "dormitorios",
+    "duracion": 6.0
+   },
+   {
+    "clave": "evaluacion",
+    "duracion": 14.15
+   }
+  ],
+  "07-nivel6": [
+   {
+    "clave": "tvxq2009",
+    "duracion": 21.81
+   },
+   {
+    "clave": "sieteanos",
+    "duracion": 12.07
+   },
+   {
+    "clave": "jessica",
+    "duracion": 4.28
+   },
+   {
+    "clave": "wonho",
+    "duracion": 5.84
+   }
+  ],
+  "08-nivel7": [
+   {
+    "clave": "producex",
+    "duracion": 13.4
+   },
+   {
+    "clave": "x1",
+    "duracion": 4.21
+   },
+   {
+    "clave": "sajaegi",
+    "duracion": 6.51
+   },
+   {
+    "clave": "burningsun",
+    "duracion": 11.1
+   },
+   {
+    "clave": "sasaengs",
+    "duracion": 4.59
+   },
+   {
+    "clave": "dispatch",
+    "duracion": 9.19
+   }
+  ],
+  "09-nivel8": [
+   {
+    "clave": "jonghyun",
+    "duracion": 12.8
+   },
+   {
+    "clave": "sulli",
+    "duracion": 2.5
+   },
+   {
+    "clave": "goohara",
+    "duracion": 8.15
+   },
+   {
+    "clave": "tara",
+    "duracion": 5.43
+   },
+   {
+    "clave": "april",
+    "duracion": 2.5
+   },
+   {
+    "clave": "ladiescode",
+    "duracion": 13.62
+   }
+  ],
+  "10-nivel9": [
+   {
+    "clave": "x1fondo",
+    "duracion": 11.75
+   },
+   {
+    "clave": "bestie",
+    "duracion": 4.93
+   },
+   {
+    "clave": "wassup",
+    "duracion": 2.5
+   },
+   {
+    "clave": "nugu",
+    "duracion": 27.82
+   }
+  ]
+ }
+}
