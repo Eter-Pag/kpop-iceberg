@@ -15,7 +15,7 @@ import { ESCENAS, FPS, type Escena, type Segmento } from "./escenas";
 
 const ChartIntro: React.FC = () => {
   const frame = useCurrentFrame();
-  const y = interpolate(frame, [0, 8 * FPS], [0, -1500], { extrapolateRight: "clamp" });
+  const y = interpolate(frame, [0, 8 * FPS], [40, -1080], { extrapolateRight: "clamp" });
   const opacidad = interpolate(frame, [7.2 * FPS, 8 * FPS], [1, 0], {
     extrapolateLeft: "clamp",
     extrapolateRight: "clamp",
@@ -27,10 +27,10 @@ const ChartIntro: React.FC = () => {
       <Img
         src={staticFile("iceberg-chart.png")}
         style={{
-          width: 720,
-          height: 1280,
+          width: 860,
+          height: 1529,
           position: "absolute",
-          left: 600,
+          left: 530,
           top: y,
           objectFit: "cover",
         }}
