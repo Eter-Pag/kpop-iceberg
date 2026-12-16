@@ -56,3 +56,5 @@ jobs:
           name: verificacion-${{ inputs.etiqueta }}
           path: verificacion/
           retention-days: 14
+
+# registro de workflow
