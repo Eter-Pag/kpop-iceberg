@@ -15,16 +15,21 @@ import { ESCENAS, FPS, type Escena, type Segmento } from "./escenas";
 
 const ChartIntro: React.FC = () => {
   const frame = useCurrentFrame();
-  // La imagen del iceberg es 16:9 y llena TODA la pantalla, con un
-  // zoom lento durante los 8 s de la intro.
-  const zoom = interpolate(frame, [0, 8 * FPS], [1.0, 1.07], {
-    extrapolateRight: "clamp",
-  });
-  const opacidad = interpolate(frame, [7.2 * FPS, 8 * FPS], [1, 0], {
+  // La imagen del iceberg es larga (1920x8889): llena el ancho de la
+  // pantalla y la cámara baja recorriéndola durante 12 s, con una
+  // pausa breve al inicio y al final.
+  const ALTO_IMAGEN = 8889;
+  const y = interpolate(
+    frame,
+    [0, 0.6 * FPS, 11.2 * FPS, 12 * FPS],
+    [0, 0, -(ALTO_IMAGEN - 1080), -(ALTO_IMAGEN - 1080)],
+    { extrapolateRight: "clamp" }
+  );
+  const opacidad = interpolate(frame, [11.2 * FPS, 12 * FPS], [1, 0], {
     extrapolateLeft: "clamp",
     extrapolateRight: "clamp",
   });
-  const pop = spring({ frame: frame - 20, fps: FPS, config: { damping: 120 } });
+  const pop = spring({ frame: frame - 45, fps: FPS, config: { damping: 120 } });
   const escala = interpolate(pop, [0, 1], [0.6, 1]);
   return (
     <AbsoluteFill style={{ backgroundColor: "#04101f", opacity: opacidad, overflow: "hidden" }}>
@@ -32,12 +37,11 @@ const ChartIntro: React.FC = () => {
         src={staticFile("iceberg-chart.png")}
         style={{
           width: 1920,
-          height: 1080,
+          height: ALTO_IMAGEN,
           position: "absolute",
           left: 0,
-          top: 0,
+          top: y,
           objectFit: "cover",
-          transform: `scale(${zoom})`,
         }}
       />
       <AbsoluteFill
@@ -346,7 +350,7 @@ const EscenaComp: React.FC<{ escena: Escena }> = ({ escena }) => {
           <Sequence key={i} from={desde} durationInFrames={dur}>
             <Toma segmento={seg} indice={i} nivel={escena.nivel} />
             {escena.nivel === 0 ? (
-              <Sequence from={8 * FPS}>
+              <Sequence from={12 * FPS}>
                 <EtiquetaSegmento texto={seg.etiqueta} color={escena.color} />
               </Sequence>
             ) : (
@@ -355,7 +359,7 @@ const EscenaComp: React.FC<{ escena: Escena }> = ({ escena }) => {
             <Subtitulos
               segmento={seg}
               color={escena.color}
-              desdeFrame={escena.nivel === 0 ? 8 * FPS : 0}
+              desdeFrame={escena.nivel === 0 ? 12 * FPS : 0}
             />
           </Sequence>
         );
@@ -363,7 +367,7 @@ const EscenaComp: React.FC<{ escena: Escena }> = ({ escena }) => {
       {escena.nivel === 0 ? <ChartIntro /> : null}
       {escena.nivel > 0 ? <SplashNivel escena={escena} /> : null}
       {escena.nivel === 0 ? (
-        <Sequence from={8 * FPS}>
+        <Sequence from={12 * FPS}>
           <Ficha escena={escena} />
         </Sequence>
       ) : (
