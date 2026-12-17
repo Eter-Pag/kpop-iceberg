@@ -1,0 +1,6476 @@
+{
+ "words": [
+  {
+   "word": "Todo",
+   "start": 0.0,
+   "end": 0.22,
+   "prob": 0.655
+  },
+  {
+   "word": "el",
+   "start": 0.22,
+   "end": 0.42,
+   "prob": 0.995
+  },
+  {
+   "word": "mundo",
+   "start": 0.42,
+   "end": 0.66,
+   "prob": 0.996
+  },
+  {
+   "word": "conoce",
+   "start": 0.66,
+   "end": 1.12,
+   "prob": 0.993
+  },
+  {
+   "word": "la",
+   "start": 1.12,
+   "end": 1.28,
+   "prob": 0.955
+  },
+  {
+   "word": "punta",
+   "start": 1.28,
+   "end": 1.66,
+   "prob": 0.988
+  },
+  {
+   "word": "del",
+   "start": 1.66,
+   "end": 1.84,
+   "prob": 0.319
+  },
+  {
+   "word": "iceberg,",
+   "start": 1.84,
+   "end": 2.18,
+   "prob": 0.828
+  },
+  {
+   "word": "los",
+   "start": 2.64,
+   "end": 2.76,
+   "prob": 0.965
+  },
+  {
+   "word": "estadios",
+   "start": 2.76,
+   "end": 3.22,
+   "prob": 0.965
+  },
+  {
+   "word": "llenos,",
+   "start": 3.22,
+   "end": 3.62,
+   "prob": 0.759
+  },
+  {
+   "word": "los",
+   "start": 3.96,
+   "end": 4.1,
+   "prob": 0.988
+  },
+  {
+   "word": "records,",
+   "start": 4.1,
+   "end": 4.58,
+   "prob": 0.683
+  },
+  {
+   "word": "las",
+   "start": 5.0,
+   "end": 5.1,
+   "prob": 0.98
+  },
+  {
+   "word": "canciones",
+   "start": 5.1,
+   "end": 5.4,
+   "prob": 0.998
+  },
+  {
+   "word": "que",
+   "start": 5.4,
+   "end": 5.64,
+   "prob": 0.992
+  },
+  {
+   "word": "suenan",
+   "start": 5.64,
+   "end": 5.92,
+   "prob": 0.97
+  },
+  {
+   "word": "en",
+   "start": 5.92,
+   "end": 6.14,
+   "prob": 0.987
+  },
+  {
+   "word": "todo",
+   "start": 6.14,
+   "end": 6.38,
+   "prob": 0.975
+  },
+  {
+   "word": "el",
+   "start": 6.38,
+   "end": 6.58,
+   "prob": 0.996
+  },
+  {
+   "word": "planeta,",
+   "start": 6.58,
+   "end": 6.98,
+   "prob": 0.992
+  },
+  {
+   "word": "pero",
+   "start": 7.44,
+   "end": 7.66,
+   "prob": 0.965
+  },
+  {
+   "word": "el",
+   "start": 7.66,
+   "end": 7.82,
+   "prob": 0.991
+  },
+  {
+   "word": "kpop",
+   "start": 7.82,
+   "end": 8.2,
+   "prob": 0.615
+  },
+  {
+   "word": "es",
+   "start": 8.2,
+   "end": 8.5,
+   "prob": 0.984
+  },
+  {
+   "word": "mucho",
+   "start": 8.5,
+   "end": 8.92,
+   "prob": 0.981
+  },
+  {
+   "word": "más",
+   "start": 8.92,
+   "end": 9.2,
+   "prob": 0.941
+  },
+  {
+   "word": "profundo",
+   "start": 9.2,
+   "end": 9.72,
+   "prob": 0.994
+  },
+  {
+   "word": "que",
+   "start": 9.72,
+   "end": 9.92,
+   "prob": 0.982
+  },
+  {
+   "word": "eso.",
+   "start": 9.92,
+   "end": 10.16,
+   "prob": 0.992
+  },
+  {
+   "word": "Hoy",
+   "start": 10.76,
+   "end": 10.98,
+   "prob": 0.966
+  },
+  {
+   "word": "vamos",
+   "start": 10.98,
+   "end": 11.22,
+   "prob": 0.975
+  },
+  {
+   "word": "a",
+   "start": 11.22,
+   "end": 11.38,
+   "prob": 0.995
+  },
+  {
+   "word": "bajar",
+   "start": 11.38,
+   "end": 11.7,
+   "prob": 0.997
+  },
+  {
+   "word": "nivel",
+   "start": 11.7,
+   "end": 12.06,
+   "prob": 0.983
+  },
+  {
+   "word": "por",
+   "start": 12.06,
+   "end": 12.3,
+   "prob": 0.997
+  },
+  {
+   "word": "nivel,",
+   "start": 12.3,
+   "end": 12.6,
+   "prob": 0.994
+  },
+  {
+   "word": "desde",
+   "start": 12.98,
+   "end": 13.16,
+   "prob": 0.971
+  },
+  {
+   "word": "lo",
+   "start": 13.16,
+   "end": 13.34,
+   "prob": 0.975
+  },
+  {
+   "word": "que",
+   "start": 13.34,
+   "end": 13.46,
+   "prob": 0.997
+  },
+  {
+   "word": "todos",
+   "start": 13.46,
+   "end": 13.7,
+   "prob": 0.993
+  },
+  {
+   "word": "conocen",
+   "start": 13.7,
+   "end": 14.36,
+   "prob": 0.995
+  },
+  {
+   "word": "hasta",
+   "start": 14.36,
+   "end": 14.72,
+   "prob": 0.671
+  },
+  {
+   "word": "lo",
+   "start": 14.72,
+   "end": 14.86,
+   "prob": 0.993
+  },
+  {
+   "word": "que",
+   "start": 14.86,
+   "end": 14.98,
+   "prob": 0.995
+  },
+  {
+   "word": "casi",
+   "start": 14.98,
+   "end": 15.24,
+   "prob": 0.987
+  },
+  {
+   "word": "nadie",
+   "start": 15.24,
+   "end": 15.72,
+   "prob": 0.998
+  },
+  {
+   "word": "se",
+   "start": 15.72,
+   "end": 15.94,
+   "prob": 0.998
+  },
+  {
+   "word": "atreve",
+   "start": 15.94,
+   "end": 16.3,
+   "prob": 0.986
+  },
+  {
+   "word": "a",
+   "start": 16.3,
+   "end": 16.42,
+   "prob": 0.997
+  },
+  {
+   "word": "contar.",
+   "start": 16.42,
+   "end": 16.7,
+   "prob": 0.995
+  },
+  {
+   "word": "Agárrate,",
+   "start": 17.32,
+   "end": 17.86,
+   "prob": 0.931
+  },
+  {
+   "word": "porque",
+   "start": 18.24,
+   "end": 18.46,
+   "prob": 0.946
+  },
+  {
+   "word": "el",
+   "start": 18.46,
+   "end": 18.64,
+   "prob": 0.999
+  },
+  {
+   "word": "agua",
+   "start": 18.64,
+   "end": 18.82,
+   "prob": 0.999
+  },
+  {
+   "word": "se",
+   "start": 18.82,
+   "end": 19.04,
+   "prob": 0.995
+  },
+  {
+   "word": "pone",
+   "start": 19.04,
+   "end": 19.38,
+   "prob": 0.996
+  },
+  {
+   "word": "fría,",
+   "start": 19.38,
+   "end": 19.78,
+   "prob": 0.991
+  },
+  {
+   "word": "nivel",
+   "start": 20.02,
+   "end": 20.38,
+   "prob": 0.654
+  },
+  {
+   "word": "1,",
+   "start": 20.38,
+   "end": 20.74,
+   "prob": 0.833
+  },
+  {
+   "word": "la",
+   "start": 21.2,
+   "end": 21.3,
+   "prob": 0.96
+  },
+  {
+   "word": "superficie.",
+   "start": 21.3,
+   "end": 22.1,
+   "prob": 0.989
+  },
+  {
+   "word": "Esto",
+   "start": 22.5,
+   "end": 22.82,
+   "prob": 0.953
+  },
+  {
+   "word": "es",
+   "start": 22.82,
+   "end": 22.96,
+   "prob": 0.998
+  },
+  {
+   "word": "lo",
+   "start": 22.96,
+   "end": 23.06,
+   "prob": 0.998
+  },
+  {
+   "word": "que",
+   "start": 23.06,
+   "end": 23.16,
+   "prob": 0.998
+  },
+  {
+   "word": "ve",
+   "start": 23.16,
+   "end": 23.3,
+   "prob": 0.901
+  },
+  {
+   "word": "cualquiera",
+   "start": 23.3,
+   "end": 23.92,
+   "prob": 0.994
+  },
+  {
+   "word": "que",
+   "start": 23.92,
+   "end": 24.1,
+   "prob": 0.992
+  },
+  {
+   "word": "enciende",
+   "start": 24.1,
+   "end": 24.44,
+   "prob": 0.988
+  },
+  {
+   "word": "la",
+   "start": 24.44,
+   "end": 24.58,
+   "prob": 0.992
+  },
+  {
+   "word": "televisión,",
+   "start": 24.58,
+   "end": 25.18,
+   "prob": 0.933
+  },
+  {
+   "word": "BTS,",
+   "start": 25.54,
+   "end": 26.0,
+   "prob": 0.875
+  },
+  {
+   "word": "el",
+   "start": 26.64,
+   "end": 26.8,
+   "prob": 0.971
+  },
+  {
+   "word": "grupo",
+   "start": 26.8,
+   "end": 27.0,
+   "prob": 0.996
+  },
+  {
+   "word": "que",
+   "start": 27.0,
+   "end": 27.22,
+   "prob": 0.998
+  },
+  {
+   "word": "llenó",
+   "start": 27.22,
+   "end": 27.48,
+   "prob": 0.939
+  },
+  {
+   "word": "estadios",
+   "start": 27.48,
+   "end": 27.94,
+   "prob": 0.895
+  },
+  {
+   "word": "en",
+   "start": 27.94,
+   "end": 28.18,
+   "prob": 0.988
+  },
+  {
+   "word": "tres",
+   "start": 28.18,
+   "end": 28.4,
+   "prob": 0.728
+  },
+  {
+   "word": "continentes",
+   "start": 28.4,
+   "end": 29.08,
+   "prob": 0.96
+  },
+  {
+   "word": "y",
+   "start": 29.08,
+   "end": 29.52,
+   "prob": 0.882
+  },
+  {
+   "word": "llevó",
+   "start": 29.52,
+   "end": 29.8,
+   "prob": 0.972
+  },
+  {
+   "word": "el",
+   "start": 29.8,
+   "end": 29.88,
+   "prob": 0.991
+  },
+  {
+   "word": "coreano",
+   "start": 29.88,
+   "end": 30.26,
+   "prob": 0.992
+  },
+  {
+   "word": "a",
+   "start": 30.26,
+   "end": 30.38,
+   "prob": 0.971
+  },
+  {
+   "word": "lo",
+   "start": 30.38,
+   "end": 30.5,
+   "prob": 0.987
+  },
+  {
+   "word": "más",
+   "start": 30.5,
+   "end": 30.84,
+   "prob": 0.952
+  },
+  {
+   "word": "alto",
+   "start": 30.84,
+   "end": 31.1,
+   "prob": 0.998
+  },
+  {
+   "word": "de",
+   "start": 31.1,
+   "end": 31.28,
+   "prob": 0.994
+  },
+  {
+   "word": "las",
+   "start": 31.28,
+   "end": 31.42,
+   "prob": 0.982
+  },
+  {
+   "word": "listas",
+   "start": 31.42,
+   "end": 31.8,
+   "prob": 0.995
+  },
+  {
+   "word": "mundiales.",
+   "start": 31.8,
+   "end": 32.42,
+   "prob": 0.992
+  },
+  {
+   "word": "Blackpink,",
+   "start": 32.86,
+   "end": 33.46,
+   "prob": 0.877
+  },
+  {
+   "word": "con",
+   "start": 33.76,
+   "end": 33.88,
+   "prob": 0.634
+  },
+  {
+   "word": "coachela,",
+   "start": 33.88,
+   "end": 34.4,
+   "prob": 0.651
+  },
+  {
+   "word": "moda",
+   "start": 34.7,
+   "end": 34.98,
+   "prob": 0.983
+  },
+  {
+   "word": "de",
+   "start": 34.98,
+   "end": 35.08,
+   "prob": 0.972
+  },
+  {
+   "word": "lujo",
+   "start": 35.08,
+   "end": 35.48,
+   "prob": 0.995
+  },
+  {
+   "word": "y",
+   "start": 35.48,
+   "end": 35.66,
+   "prob": 0.96
+  },
+  {
+   "word": "miles",
+   "start": 35.66,
+   "end": 36.02,
+   "prob": 0.958
+  },
+  {
+   "word": "de",
+   "start": 36.02,
+   "end": 36.22,
+   "prob": 0.996
+  },
+  {
+   "word": "millones",
+   "start": 36.22,
+   "end": 36.56,
+   "prob": 0.988
+  },
+  {
+   "word": "de",
+   "start": 36.56,
+   "end": 36.78,
+   "prob": 0.995
+  },
+  {
+   "word": "reproducciones.",
+   "start": 36.78,
+   "end": 37.42,
+   "prob": 0.994
+  },
+  {
+   "word": "Twice,",
+   "start": 37.88,
+   "end": 38.18,
+   "prob": 0.63
+  },
+  {
+   "word": "Stray",
+   "start": 38.68,
+   "end": 38.9,
+   "prob": 0.917
+  },
+  {
+   "word": "Kids",
+   "start": 38.9,
+   "end": 39.16,
+   "prob": 0.873
+  },
+  {
+   "word": "y",
+   "start": 39.16,
+   "end": 39.42,
+   "prob": 0.942
+  },
+  {
+   "word": "Seventeen,",
+   "start": 39.42,
+   "end": 39.98,
+   "prob": 0.961
+  },
+  {
+   "word": "máquinas",
+   "start": 40.36,
+   "end": 40.84,
+   "prob": 0.986
+  },
+  {
+   "word": "de",
+   "start": 40.84,
+   "end": 40.98,
+   "prob": 0.996
+  },
+  {
+   "word": "ventas",
+   "start": 40.98,
+   "end": 41.42,
+   "prob": 0.981
+  },
+  {
+   "word": "y",
+   "start": 41.42,
+   "end": 41.62,
+   "prob": 0.996
+  },
+  {
+   "word": "giras",
+   "start": 41.62,
+   "end": 41.98,
+   "prob": 0.991
+  },
+  {
+   "word": "mundiales.",
+   "start": 41.98,
+   "end": 42.64,
+   "prob": 0.995
+  },
+  {
+   "word": "Isai,",
+   "start": 42.96,
+   "end": 43.36,
+   "prob": 0.538
+  },
+  {
+   "word": "el",
+   "start": 43.82,
+   "end": 43.96,
+   "prob": 0.984
+  },
+  {
+   "word": "hombre",
+   "start": 43.96,
+   "end": 44.16,
+   "prob": 0.998
+  },
+  {
+   "word": "que",
+   "start": 44.16,
+   "end": 44.34,
+   "prob": 0.989
+  },
+  {
+   "word": "en",
+   "start": 44.34,
+   "end": 44.46,
+   "prob": 0.982
+  },
+  {
+   "word": "2012",
+   "start": 44.46,
+   "end": 44.98,
+   "prob": 0.932
+  },
+  {
+   "word": "rompió",
+   "start": 44.98,
+   "end": 45.62,
+   "prob": 0.987
+  },
+  {
+   "word": "internet",
+   "start": 45.62,
+   "end": 46.0,
+   "prob": 0.649
+  },
+  {
+   "word": "con",
+   "start": 46.0,
+   "end": 46.28,
+   "prob": 0.993
+  },
+  {
+   "word": "Gangnam",
+   "start": 46.28,
+   "end": 46.66,
+   "prob": 0.958
+  },
+  {
+   "word": "Style",
+   "start": 46.66,
+   "end": 46.96,
+   "prob": 0.942
+  },
+  {
+   "word": "y",
+   "start": 46.96,
+   "end": 47.4,
+   "prob": 0.951
+  },
+  {
+   "word": "abrió",
+   "start": 47.4,
+   "end": 47.66,
+   "prob": 0.992
+  },
+  {
+   "word": "la",
+   "start": 47.66,
+   "end": 47.78,
+   "prob": 0.995
+  },
+  {
+   "word": "puerta",
+   "start": 47.78,
+   "end": 48.1,
+   "prob": 0.994
+  },
+  {
+   "word": "para",
+   "start": 48.1,
+   "end": 48.42,
+   "prob": 0.985
+  },
+  {
+   "word": "todos",
+   "start": 48.42,
+   "end": 48.8,
+   "prob": 0.973
+  },
+  {
+   "word": "los",
+   "start": 48.8,
+   "end": 49.04,
+   "prob": 0.986
+  },
+  {
+   "word": "demás.",
+   "start": 49.04,
+   "end": 49.32,
+   "prob": 0.992
+  },
+  {
+   "word": "Si",
+   "start": 49.88,
+   "end": 50.02,
+   "prob": 0.966
+  },
+  {
+   "word": "solo",
+   "start": 50.02,
+   "end": 50.22,
+   "prob": 0.879
+  },
+  {
+   "word": "conoces",
+   "start": 50.22,
+   "end": 50.68,
+   "prob": 0.983
+  },
+  {
+   "word": "este",
+   "start": 50.68,
+   "end": 50.92,
+   "prob": 0.967
+  },
+  {
+   "word": "nivel,",
+   "start": 50.92,
+   "end": 51.2,
+   "prob": 0.995
+  },
+  {
+   "word": "conoces",
+   "start": 51.62,
+   "end": 52.04,
+   "prob": 0.987
+  },
+  {
+   "word": "la",
+   "start": 52.04,
+   "end": 52.2,
+   "prob": 0.993
+  },
+  {
+   "word": "foto,",
+   "start": 52.2,
+   "end": 52.46,
+   "prob": 0.997
+  },
+  {
+   "word": "pero",
+   "start": 52.9,
+   "end": 53.08,
+   "prob": 0.98
+  },
+  {
+   "word": "la",
+   "start": 53.08,
+   "end": 53.24,
+   "prob": 0.991
+  },
+  {
+   "word": "foto",
+   "start": 53.24,
+   "end": 53.52,
+   "prob": 0.995
+  },
+  {
+   "word": "es",
+   "start": 53.52,
+   "end": 53.96,
+   "prob": 0.974
+  },
+  {
+   "word": "solo",
+   "start": 53.96,
+   "end": 54.22,
+   "prob": 0.667
+  },
+  {
+   "word": "la",
+   "start": 54.22,
+   "end": 54.42,
+   "prob": 0.994
+  },
+  {
+   "word": "punta.",
+   "start": 54.42,
+   "end": 54.78,
+   "prob": 0.996
+  },
+  {
+   "word": "Nivel",
+   "start": 54.78,
+   "end": 55.42,
+   "prob": 0.489
+  },
+  {
+   "word": "2,",
+   "start": 55.42,
+   "end": 55.8,
+   "prob": 0.881
+  },
+  {
+   "word": "justo",
+   "start": 56.2,
+   "end": 56.62,
+   "prob": 0.933
+  },
+  {
+   "word": "bajo",
+   "start": 56.62,
+   "end": 56.92,
+   "prob": 0.976
+  },
+  {
+   "word": "la",
+   "start": 56.92,
+   "end": 57.1,
+   "prob": 0.993
+  },
+  {
+   "word": "superficie.",
+   "start": 57.1,
+   "end": 57.84,
+   "prob": 0.997
+  },
+  {
+   "word": "Aquí",
+   "start": 58.22,
+   "end": 58.58,
+   "prob": 0.957
+  },
+  {
+   "word": "viven",
+   "start": 58.58,
+   "end": 58.86,
+   "prob": 0.978
+  },
+  {
+   "word": "los",
+   "start": 58.86,
+   "end": 59.0,
+   "prob": 0.993
+  },
+  {
+   "word": "grupos",
+   "start": 59.0,
+   "end": 59.32,
+   "prob": 0.995
+  },
+  {
+   "word": "que",
+   "start": 59.32,
+   "end": 59.52,
+   "prob": 0.994
+  },
+  {
+   "word": "dominan",
+   "start": 59.52,
+   "end": 60.04,
+   "prob": 0.99
+  },
+  {
+   "word": "el",
+   "start": 60.04,
+   "end": 60.18,
+   "prob": 0.993
+  },
+  {
+   "word": "presente.",
+   "start": 60.18,
+   "end": 60.48,
+   "prob": 0.995
+  },
+  {
+   "word": "Aespa,",
+   "start": 61.14,
+   "end": 61.66,
+   "prob": 0.751
+  },
+  {
+   "word": "con",
+   "start": 61.92,
+   "end": 62.0,
+   "prob": 0.992
+  },
+  {
+   "word": "su",
+   "start": 62.0,
+   "end": 62.14,
+   "prob": 0.998
+  },
+  {
+   "word": "concepto",
+   "start": 62.14,
+   "end": 62.64,
+   "prob": 0.992
+  },
+  {
+   "word": "de",
+   "start": 62.64,
+   "end": 62.7,
+   "prob": 0.995
+  },
+  {
+   "word": "avatares",
+   "start": 62.7,
+   "end": 63.22,
+   "prob": 0.811
+  },
+  {
+   "word": "y",
+   "start": 63.22,
+   "end": 63.38,
+   "prob": 0.994
+  },
+  {
+   "word": "mundos",
+   "start": 63.38,
+   "end": 63.74,
+   "prob": 0.994
+  },
+  {
+   "word": "virtuales.",
+   "start": 63.74,
+   "end": 64.34,
+   "prob": 0.993
+  },
+  {
+   "word": "New",
+   "start": 64.7,
+   "end": 65.0,
+   "prob": 0.959
+  },
+  {
+   "word": "Jeans,",
+   "start": 65.0,
+   "end": 65.34,
+   "prob": 0.798
+  },
+  {
+   "word": "que",
+   "start": 65.62,
+   "end": 65.7,
+   "prob": 0.994
+  },
+  {
+   "word": "cambió",
+   "start": 65.7,
+   "end": 66.06,
+   "prob": 0.977
+  },
+  {
+   "word": "el",
+   "start": 66.06,
+   "end": 66.14,
+   "prob": 0.996
+  },
+  {
+   "word": "sonido",
+   "start": 66.14,
+   "end": 66.44,
+   "prob": 0.997
+  },
+  {
+   "word": "del",
+   "start": 66.44,
+   "end": 66.64,
+   "prob": 0.92
+  },
+  {
+   "word": "kpop",
+   "start": 66.64,
+   "end": 67.08,
+   "prob": 0.499
+  },
+  {
+   "word": "con",
+   "start": 67.08,
+   "end": 67.3,
+   "prob": 0.979
+  },
+  {
+   "word": "canciones",
+   "start": 67.3,
+   "end": 67.62,
+   "prob": 0.997
+  },
+  {
+   "word": "cortas",
+   "start": 67.62,
+   "end": 68.26,
+   "prob": 0.995
+  },
+  {
+   "word": "y",
+   "start": 68.26,
+   "end": 68.42,
+   "prob": 0.927
+  },
+  {
+   "word": "estética",
+   "start": 68.42,
+   "end": 68.94,
+   "prob": 0.98
+  },
+  {
+   "word": "y",
+   "start": 68.94,
+   "end": 69.18,
+   "prob": 0.712
+  },
+  {
+   "word": "dosca.",
+   "start": 69.18,
+   "end": 69.56,
+   "prob": 0.604
+  },
+  {
+   "word": "I've",
+   "start": 70.08,
+   "end": 70.5,
+   "prob": 0.358
+  },
+  {
+   "word": "y",
+   "start": 70.5,
+   "end": 70.7,
+   "prob": 0.666
+  },
+  {
+   "word": "Leceraphim,",
+   "start": 70.7,
+   "end": 71.3,
+   "prob": 0.571
+  },
+  {
+   "word": "reinas",
+   "start": 71.64,
+   "end": 72.12,
+   "prob": 0.948
+  },
+  {
+   "word": "de",
+   "start": 72.12,
+   "end": 72.24,
+   "prob": 0.997
+  },
+  {
+   "word": "las",
+   "start": 72.24,
+   "end": 72.34,
+   "prob": 0.977
+  },
+  {
+   "word": "listas",
+   "start": 72.34,
+   "end": 72.68,
+   "prob": 0.993
+  },
+  {
+   "word": "coreanas.",
+   "start": 72.68,
+   "end": 73.14,
+   "prob": 0.955
+  },
+  {
+   "word": "En",
+   "start": 73.7,
+   "end": 73.82,
+   "prob": 0.848
+  },
+  {
+   "word": "Hypen,",
+   "start": 73.82,
+   "end": 74.26,
+   "prob": 0.871
+  },
+  {
+   "word": "TXT,",
+   "start": 74.62,
+   "end": 75.1,
+   "prob": 0.97
+  },
+  {
+   "word": "Itzy",
+   "start": 75.56,
+   "end": 75.98,
+   "prob": 0.803
+  },
+  {
+   "word": "y",
+   "start": 75.98,
+   "end": 76.3,
+   "prob": 0.957
+  },
+  {
+   "word": "G",
+   "start": 76.3,
+   "end": 76.52,
+   "prob": 0.655
+  },
+  {
+   "word": "Idol,",
+   "start": 76.52,
+   "end": 76.82,
+   "prob": 0.256
+  },
+  {
+   "word": "que",
+   "start": 77.16,
+   "end": 77.28,
+   "prob": 0.992
+  },
+  {
+   "word": "llenan",
+   "start": 77.28,
+   "end": 77.54,
+   "prob": 0.983
+  },
+  {
+   "word": "arenas",
+   "start": 77.54,
+   "end": 77.96,
+   "prob": 0.946
+  },
+  {
+   "word": "en",
+   "start": 77.96,
+   "end": 78.12,
+   "prob": 0.988
+  },
+  {
+   "word": "Asia,",
+   "start": 78.12,
+   "end": 78.42,
+   "prob": 0.951
+  },
+  {
+   "word": "América",
+   "start": 78.8,
+   "end": 79.04,
+   "prob": 0.935
+  },
+  {
+   "word": "y",
+   "start": 79.04,
+   "end": 79.5,
+   "prob": 0.95
+  },
+  {
+   "word": "Europa.",
+   "start": 79.5,
+   "end": 79.82,
+   "prob": 0.995
+  },
+  {
+   "word": "Son",
+   "start": 80.32,
+   "end": 80.56,
+   "prob": 0.54
+  },
+  {
+   "word": "famosos,",
+   "start": 80.56,
+   "end": 81.04,
+   "prob": 0.99
+  },
+  {
+   "word": "sí.",
+   "start": 81.28,
+   "end": 81.48,
+   "prob": 0.569
+  },
+  {
+   "word": "Pero",
+   "start": 81.48,
+   "end": 82.12,
+   "prob": 0.307
+  },
+  {
+   "word": "todavía",
+   "start": 82.12,
+   "end": 82.5,
+   "prob": 0.956
+  },
+  {
+   "word": "hay",
+   "start": 82.5,
+   "end": 82.7,
+   "prob": 0.985
+  },
+  {
+   "word": "millones",
+   "start": 82.7,
+   "end": 83.06,
+   "prob": 0.988
+  },
+  {
+   "word": "de",
+   "start": 83.06,
+   "end": 83.34,
+   "prob": 0.996
+  },
+  {
+   "word": "personas",
+   "start": 83.34,
+   "end": 83.62,
+   "prob": 0.995
+  },
+  {
+   "word": "que",
+   "start": 83.62,
+   "end": 83.9,
+   "prob": 0.991
+  },
+  {
+   "word": "no",
+   "start": 83.9,
+   "end": 84.08,
+   "prob": 0.995
+  },
+  {
+   "word": "saben",
+   "start": 84.08,
+   "end": 84.38,
+   "prob": 0.992
+  },
+  {
+   "word": "ni",
+   "start": 84.38,
+   "end": 84.6,
+   "prob": 0.707
+  },
+  {
+   "word": "sus",
+   "start": 84.6,
+   "end": 84.8,
+   "prob": 0.986
+  },
+  {
+   "word": "nombres.",
+   "start": 84.8,
+   "end": 85.2,
+   "prob": 0.974
+  },
+  {
+   "word": "Y",
+   "start": 85.66,
+   "end": 85.84,
+   "prob": 0.915
+  },
+  {
+   "word": "eso",
+   "start": 85.84,
+   "end": 86.04,
+   "prob": 0.955
+  },
+  {
+   "word": "que",
+   "start": 86.04,
+   "end": 86.18,
+   "prob": 0.948
+  },
+  {
+   "word": "apenas",
+   "start": 86.18,
+   "end": 86.58,
+   "prob": 0.971
+  },
+  {
+   "word": "hemos",
+   "start": 86.58,
+   "end": 86.82,
+   "prob": 0.982
+  },
+  {
+   "word": "empezado",
+   "start": 86.82,
+   "end": 87.38,
+   "prob": 0.989
+  },
+  {
+   "word": "a",
+   "start": 87.38,
+   "end": 87.46,
+   "prob": 0.987
+  },
+  {
+   "word": "bajar.",
+   "start": 87.46,
+   "end": 87.82,
+   "prob": 0.998
+  },
+  {
+   "word": "Nivel",
+   "start": 88.12,
+   "end": 88.32,
+   "prob": 0.523
+  },
+  {
+   "word": "3,",
+   "start": 88.32,
+   "end": 88.68,
+   "prob": 0.753
+  },
+  {
+   "word": "lo",
+   "start": 89.16,
+   "end": 89.38,
+   "prob": 0.728
+  },
+  {
+   "word": "que",
+   "start": 89.38,
+   "end": 89.52,
+   "prob": 0.995
+  },
+  {
+   "word": "conocen",
+   "start": 89.52,
+   "end": 90.0,
+   "prob": 0.998
+  },
+  {
+   "word": "los",
+   "start": 90.0,
+   "end": 90.18,
+   "prob": 0.984
+  },
+  {
+   "word": "fans",
+   "start": 90.18,
+   "end": 90.52,
+   "prob": 0.966
+  },
+  {
+   "word": "de",
+   "start": 90.52,
+   "end": 90.78,
+   "prob": 0.989
+  },
+  {
+   "word": "verdad.",
+   "start": 90.78,
+   "end": 91.14,
+   "prob": 0.976
+  },
+  {
+   "word": "EXO,",
+   "start": 91.7,
+   "end": 92.22,
+   "prob": 0.756
+  },
+  {
+   "word": "los",
+   "start": 92.52,
+   "end": 92.62,
+   "prob": 0.857
+  },
+  {
+   "word": "reyes",
+   "start": 92.62,
+   "end": 93.0,
+   "prob": 0.891
+  },
+  {
+   "word": "de",
+   "start": 93.0,
+   "end": 93.16,
+   "prob": 0.994
+  },
+  {
+   "word": "la",
+   "start": 93.16,
+   "end": 93.24,
+   "prob": 0.993
+  },
+  {
+   "word": "tercera",
+   "start": 93.24,
+   "end": 93.68,
+   "prob": 0.934
+  },
+  {
+   "word": "generación,",
+   "start": 93.68,
+   "end": 94.32,
+   "prob": 0.992
+  },
+  {
+   "word": "con",
+   "start": 94.6,
+   "end": 94.78,
+   "prob": 0.997
+  },
+  {
+   "word": "ventas",
+   "start": 94.78,
+   "end": 95.14,
+   "prob": 0.992
+  },
+  {
+   "word": "millonarias",
+   "start": 95.14,
+   "end": 95.68,
+   "prob": 0.991
+  },
+  {
+   "word": "y",
+   "start": 95.68,
+   "end": 96.04,
+   "prob": 0.895
+  },
+  {
+   "word": "el",
+   "start": 96.04,
+   "end": 96.18,
+   "prob": 0.975
+  },
+  {
+   "word": "legendario",
+   "start": 96.18,
+   "end": 96.78,
+   "prob": 0.976
+  },
+  {
+   "word": "Growl.",
+   "start": 96.78,
+   "end": 97.6,
+   "prob": 0.671
+  },
+  {
+   "word": "Red",
+   "start": 97.76,
+   "end": 98.06,
+   "prob": 0.859
+  },
+  {
+   "word": "Velvet,",
+   "start": 98.06,
+   "end": 98.4,
+   "prob": 0.994
+  },
+  {
+   "word": "con",
+   "start": 98.8,
+   "end": 98.92,
+   "prob": 0.989
+  },
+  {
+   "word": "su",
+   "start": 98.92,
+   "end": 99.06,
+   "prob": 0.999
+  },
+  {
+   "word": "doble",
+   "start": 99.06,
+   "end": 99.34,
+   "prob": 0.995
+  },
+  {
+   "word": "concepto",
+   "start": 99.34,
+   "end": 100.04,
+   "prob": 0.996
+  },
+  {
+   "word": "dulce",
+   "start": 100.04,
+   "end": 100.38,
+   "prob": 0.987
+  },
+  {
+   "word": "y",
+   "start": 100.38,
+   "end": 100.56,
+   "prob": 0.998
+  },
+  {
+   "word": "oscuro.",
+   "start": 100.56,
+   "end": 101.0,
+   "prob": 0.989
+  },
+  {
+   "word": "NCT,",
+   "start": 101.54,
+   "end": 101.9,
+   "prob": 0.965
+  },
+  {
+   "word": "el",
+   "start": 102.52,
+   "end": 102.62,
+   "prob": 0.977
+  },
+  {
+   "word": "proyecto",
+   "start": 102.62,
+   "end": 102.9,
+   "prob": 0.989
+  },
+  {
+   "word": "infinito",
+   "start": 102.9,
+   "end": 103.54,
+   "prob": 0.997
+  },
+  {
+   "word": "de",
+   "start": 103.54,
+   "end": 103.7,
+   "prob": 0.98
+  },
+  {
+   "word": "SM",
+   "start": 103.7,
+   "end": 104.12,
+   "prob": 0.98
+  },
+  {
+   "word": "con",
+   "start": 104.12,
+   "end": 104.56,
+   "prob": 0.887
+  },
+  {
+   "word": "subunidades",
+   "start": 104.56,
+   "end": 105.14,
+   "prob": 0.984
+  },
+  {
+   "word": "en",
+   "start": 105.14,
+   "end": 105.48,
+   "prob": 0.993
+  },
+  {
+   "word": "varios",
+   "start": 105.48,
+   "end": 105.78,
+   "prob": 0.998
+  },
+  {
+   "word": "países.",
+   "start": 105.78,
+   "end": 106.32,
+   "prob": 0.989
+  },
+  {
+   "word": "Got7,",
+   "start": 106.96,
+   "end": 107.4,
+   "prob": 0.582
+  },
+  {
+   "word": "que",
+   "start": 107.86,
+   "end": 107.88,
+   "prob": 0.996
+  },
+  {
+   "word": "dejó",
+   "start": 107.88,
+   "end": 108.2,
+   "prob": 0.993
+  },
+  {
+   "word": "su",
+   "start": 108.2,
+   "end": 108.3,
+   "prob": 0.989
+  },
+  {
+   "word": "agencia",
+   "start": 108.3,
+   "end": 108.72,
+   "prob": 0.988
+  },
+  {
+   "word": "y",
+   "start": 108.72,
+   "end": 109.02,
+   "prob": 0.964
+  },
+  {
+   "word": "se",
+   "start": 109.02,
+   "end": 109.14,
+   "prob": 0.993
+  },
+  {
+   "word": "quedó",
+   "start": 109.14,
+   "end": 109.42,
+   "prob": 0.988
+  },
+  {
+   "word": "con",
+   "start": 109.42,
+   "end": 109.6,
+   "prob": 0.994
+  },
+  {
+   "word": "su",
+   "start": 109.6,
+   "end": 109.78,
+   "prob": 0.997
+  },
+  {
+   "word": "propio",
+   "start": 109.78,
+   "end": 110.1,
+   "prob": 0.996
+  },
+  {
+   "word": "nombre.",
+   "start": 110.1,
+   "end": 110.5,
+   "prob": 0.998
+  },
+  {
+   "word": "Mamamoo,",
+   "start": 110.5,
+   "end": 111.6,
+   "prob": 0.922
+  },
+  {
+   "word": "las",
+   "start": 111.9,
+   "end": 112.02,
+   "prob": 0.976
+  },
+  {
+   "word": "voces",
+   "start": 112.02,
+   "end": 112.38,
+   "prob": 0.992
+  },
+  {
+   "word": "más",
+   "start": 112.38,
+   "end": 112.76,
+   "prob": 0.962
+  },
+  {
+   "word": "respetadas",
+   "start": 112.76,
+   "end": 113.48,
+   "prob": 0.994
+  },
+  {
+   "word": "de",
+   "start": 113.48,
+   "end": 113.66,
+   "prob": 0.973
+  },
+  {
+   "word": "la",
+   "start": 113.66,
+   "end": 113.74,
+   "prob": 0.998
+  },
+  {
+   "word": "industria.",
+   "start": 113.74,
+   "end": 114.24,
+   "prob": 0.993
+  },
+  {
+   "word": "ATEEZ,",
+   "start": 114.64,
+   "end": 115.26,
+   "prob": 0.724
+  },
+  {
+   "word": "Enmix,",
+   "start": 115.48,
+   "end": 115.86,
+   "prob": 0.557
+  },
+  {
+   "word": "Rise",
+   "start": 116.18,
+   "end": 116.44,
+   "prob": 0.585
+  },
+  {
+   "word": "y",
+   "start": 116.44,
+   "end": 116.8,
+   "prob": 0.757
+  },
+  {
+   "word": "Baby",
+   "start": 116.8,
+   "end": 117.08,
+   "prob": 0.984
+  },
+  {
+   "word": "Monster,",
+   "start": 117.08,
+   "end": 117.48,
+   "prob": 0.667
+  },
+  {
+   "word": "la",
+   "start": 117.88,
+   "end": 117.98,
+   "prob": 0.976
+  },
+  {
+   "word": "nueva",
+   "start": 117.98,
+   "end": 118.22,
+   "prob": 0.996
+  },
+  {
+   "word": "ola",
+   "start": 118.22,
+   "end": 118.52,
+   "prob": 0.932
+  },
+  {
+   "word": "que",
+   "start": 118.52,
+   "end": 118.74,
+   "prob": 0.991
+  },
+  {
+   "word": "ya",
+   "start": 118.74,
+   "end": 118.98,
+   "prob": 0.983
+  },
+  {
+   "word": "compite",
+   "start": 118.98,
+   "end": 119.46,
+   "prob": 0.905
+  },
+  {
+   "word": "con",
+   "start": 119.46,
+   "end": 119.66,
+   "prob": 0.991
+  },
+  {
+   "word": "los",
+   "start": 119.66,
+   "end": 119.82,
+   "prob": 0.988
+  },
+  {
+   "word": "grandes.",
+   "start": 119.82,
+   "end": 120.1,
+   "prob": 0.994
+  },
+  {
+   "word": "Si",
+   "start": 120.8,
+   "end": 121.0,
+   "prob": 0.977
+  },
+  {
+   "word": "llegaste",
+   "start": 121.0,
+   "end": 121.38,
+   "prob": 0.995
+  },
+  {
+   "word": "hasta",
+   "start": 121.38,
+   "end": 121.64,
+   "prob": 0.993
+  },
+  {
+   "word": "aquí,",
+   "start": 121.64,
+   "end": 121.94,
+   "prob": 0.971
+  },
+  {
+   "word": "ya",
+   "start": 122.28,
+   "end": 122.38,
+   "prob": 0.989
+  },
+  {
+   "word": "no",
+   "start": 122.38,
+   "end": 122.54,
+   "prob": 0.998
+  },
+  {
+   "word": "eres",
+   "start": 122.54,
+   "end": 122.76,
+   "prob": 0.998
+  },
+  {
+   "word": "un",
+   "start": 122.76,
+   "end": 122.9,
+   "prob": 0.989
+  },
+  {
+   "word": "espectador",
+   "start": 122.9,
+   "end": 123.44,
+   "prob": 0.994
+  },
+  {
+   "word": "casual,",
+   "start": 123.44,
+   "end": 123.76,
+   "prob": 0.982
+  },
+  {
+   "word": "eres",
+   "start": 124.24,
+   "end": 124.44,
+   "prob": 0.985
+  },
+  {
+   "word": "parte",
+   "start": 124.44,
+   "end": 124.92,
+   "prob": 0.993
+  },
+  {
+   "word": "del",
+   "start": 124.92,
+   "end": 125.22,
+   "prob": 0.991
+  },
+  {
+   "word": "fandom.",
+   "start": 125.22,
+   "end": 125.56,
+   "prob": 0.924
+  },
+  {
+   "word": "Nivel",
+   "start": 126.06,
+   "end": 126.36,
+   "prob": 0.909
+  },
+  {
+   "word": "4,",
+   "start": 126.36,
+   "end": 126.84,
+   "prob": 0.868
+  },
+  {
+   "word": "las",
+   "start": 127.34,
+   "end": 127.58,
+   "prob": 0.626
+  },
+  {
+   "word": "leyendas,",
+   "start": 127.58,
+   "end": 128.14,
+   "prob": 0.72
+  },
+  {
+   "word": "los",
+   "start": 128.62,
+   "end": 128.74,
+   "prob": 0.976
+  },
+  {
+   "word": "que",
+   "start": 128.74,
+   "end": 128.86,
+   "prob": 0.997
+  },
+  {
+   "word": "construyeron",
+   "start": 128.86,
+   "end": 129.56,
+   "prob": 0.997
+  },
+  {
+   "word": "todo",
+   "start": 129.56,
+   "end": 129.86,
+   "prob": 0.984
+  },
+  {
+   "word": "esto.",
+   "start": 129.86,
+   "end": 130.26,
+   "prob": 0.979
+  },
+  {
+   "word": "Big",
+   "start": 130.86,
+   "end": 131.16,
+   "prob": 0.913
+  },
+  {
+   "word": "Bang,",
+   "start": 131.16,
+   "end": 131.5,
+   "prob": 0.959
+  },
+  {
+   "word": "los",
+   "start": 131.96,
+   "end": 132.06,
+   "prob": 0.971
+  },
+  {
+   "word": "reyes",
+   "start": 132.06,
+   "end": 132.46,
+   "prob": 0.95
+  },
+  {
+   "word": "originales,",
+   "start": 132.46,
+   "end": 133.3,
+   "prob": 0.951
+  },
+  {
+   "word": "con",
+   "start": 133.5,
+   "end": 133.74,
+   "prob": 0.969
+  },
+  {
+   "word": "G",
+   "start": 133.74,
+   "end": 133.92,
+   "prob": 0.889
+  },
+  {
+   "word": "Dragon",
+   "start": 133.92,
+   "end": 134.24,
+   "prob": 0.201
+  },
+  {
+   "word": "como",
+   "start": 134.24,
+   "end": 134.56,
+   "prob": 0.979
+  },
+  {
+   "word": "el",
+   "start": 134.56,
+   "end": 134.72,
+   "prob": 0.994
+  },
+  {
+   "word": "primer",
+   "start": 134.72,
+   "end": 135.04,
+   "prob": 0.98
+  },
+  {
+   "word": "idol",
+   "start": 135.04,
+   "end": 135.36,
+   "prob": 0.89
+  },
+  {
+   "word": "autor",
+   "start": 135.36,
+   "end": 135.76,
+   "prob": 0.683
+  },
+  {
+   "word": "total.",
+   "start": 135.76,
+   "end": 136.12,
+   "prob": 0.984
+  },
+  {
+   "word": "Girls",
+   "start": 136.12,
+   "end": 137.0,
+   "prob": 0.778
+  },
+  {
+   "word": "Generation,",
+   "start": 137.0,
+   "end": 137.6,
+   "prob": 0.796
+  },
+  {
+   "word": "el",
+   "start": 138.04,
+   "end": 138.16,
+   "prob": 0.961
+  },
+  {
+   "word": "grupo",
+   "start": 138.16,
+   "end": 138.46,
+   "prob": 0.981
+  },
+  {
+   "word": "de",
+   "start": 138.46,
+   "end": 138.66,
+   "prob": 0.996
+  },
+  {
+   "word": "la",
+   "start": 138.66,
+   "end": 138.76,
+   "prob": 0.989
+  },
+  {
+   "word": "nación,",
+   "start": 138.76,
+   "end": 139.1,
+   "prob": 0.958
+  },
+  {
+   "word": "cuyo",
+   "start": 139.5,
+   "end": 139.8,
+   "prob": 0.965
+  },
+  {
+   "word": "G",
+   "start": 139.8,
+   "end": 140.02,
+   "prob": 0.432
+  },
+  {
+   "word": "cambió",
+   "start": 140.02,
+   "end": 140.48,
+   "prob": 0.988
+  },
+  {
+   "word": "la",
+   "start": 140.48,
+   "end": 140.58,
+   "prob": 0.99
+  },
+  {
+   "word": "historia",
+   "start": 140.58,
+   "end": 140.96,
+   "prob": 0.996
+  },
+  {
+   "word": "en",
+   "start": 140.96,
+   "end": 141.12,
+   "prob": 0.993
+  },
+  {
+   "word": "2009.",
+   "start": 141.12,
+   "end": 141.68,
+   "prob": 0.99
+  },
+  {
+   "word": "Super",
+   "start": 142.26,
+   "end": 142.62,
+   "prob": 0.904
+  },
+  {
+   "word": "Junior,",
+   "start": 142.62,
+   "end": 143.0,
+   "prob": 0.859
+  },
+  {
+   "word": "pioneros",
+   "start": 143.48,
+   "end": 143.96,
+   "prob": 0.91
+  },
+  {
+   "word": "del",
+   "start": 143.96,
+   "end": 144.16,
+   "prob": 0.964
+  },
+  {
+   "word": "fandom",
+   "start": 144.16,
+   "end": 144.48,
+   "prob": 0.971
+  },
+  {
+   "word": "global.",
+   "start": 144.48,
+   "end": 144.88,
+   "prob": 0.981
+  },
+  {
+   "word": "SHINee,",
+   "start": 145.36,
+   "end": 145.94,
+   "prob": 0.65
+  },
+  {
+   "word": "los",
+   "start": 146.34,
+   "end": 146.44,
+   "prob": 0.965
+  },
+  {
+   "word": "príncipes",
+   "start": 146.44,
+   "end": 147.06,
+   "prob": 0.96
+  },
+  {
+   "word": "del",
+   "start": 147.06,
+   "end": 147.24,
+   "prob": 0.971
+  },
+  {
+   "word": "escenario.",
+   "start": 147.24,
+   "end": 147.7,
+   "prob": 0.999
+  },
+  {
+   "word": "2NE1,",
+   "start": 148.7,
+   "end": 149.42,
+   "prob": 0.924
+  },
+  {
+   "word": "las",
+   "start": 149.9,
+   "end": 150.0,
+   "prob": 0.954
+  },
+  {
+   "word": "reinas",
+   "start": 150.0,
+   "end": 150.44,
+   "prob": 0.947
+  },
+  {
+   "word": "que",
+   "start": 150.44,
+   "end": 150.56,
+   "prob": 0.997
+  },
+  {
+   "word": "rompieron",
+   "start": 150.56,
+   "end": 151.04,
+   "prob": 0.993
+  },
+  {
+   "word": "el",
+   "start": 151.04,
+   "end": 151.24,
+   "prob": 0.995
+  },
+  {
+   "word": "molde",
+   "start": 151.24,
+   "end": 151.6,
+   "prob": 0.996
+  },
+  {
+   "word": "de",
+   "start": 151.6,
+   "end": 151.68,
+   "prob": 0.977
+  },
+  {
+   "word": "la",
+   "start": 151.68,
+   "end": 151.82,
+   "prob": 0.938
+  },
+  {
+   "word": "idol",
+   "start": 151.82,
+   "end": 152.06,
+   "prob": 0.701
+  },
+  {
+   "word": "perfecta.",
+   "start": 152.06,
+   "end": 152.82,
+   "prob": 0.992
+  },
+  {
+   "word": "Wonder",
+   "start": 153.28,
+   "end": 153.58,
+   "prob": 0.761
+  },
+  {
+   "word": "Girls,",
+   "start": 153.58,
+   "end": 153.94,
+   "prob": 0.955
+  },
+  {
+   "word": "las",
+   "start": 154.36,
+   "end": 154.5,
+   "prob": 0.978
+  },
+  {
+   "word": "primeras",
+   "start": 154.5,
+   "end": 154.92,
+   "prob": 0.994
+  },
+  {
+   "word": "en",
+   "start": 154.92,
+   "end": 155.08,
+   "prob": 0.995
+  },
+  {
+   "word": "entrar",
+   "start": 155.08,
+   "end": 155.34,
+   "prob": 0.993
+  },
+  {
+   "word": "al",
+   "start": 155.34,
+   "end": 155.54,
+   "prob": 0.96
+  },
+  {
+   "word": "Billboard",
+   "start": 155.54,
+   "end": 155.86,
+   "prob": 0.978
+  },
+  {
+   "word": "Hot",
+   "start": 155.86,
+   "end": 156.22,
+   "prob": 0.87
+  },
+  {
+   "word": "100.",
+   "start": 156.22,
+   "end": 156.5,
+   "prob": 0.907
+  },
+  {
+   "word": "TVXQ,",
+   "start": 157.38,
+   "end": 158.1,
+   "prob": 0.937
+  },
+  {
+   "word": "los",
+   "start": 158.52,
+   "end": 158.64,
+   "prob": 0.827
+  },
+  {
+   "word": "dioses",
+   "start": 158.64,
+   "end": 159.12,
+   "prob": 0.918
+  },
+  {
+   "word": "del",
+   "start": 159.12,
+   "end": 159.36,
+   "prob": 0.891
+  },
+  {
+   "word": "este.",
+   "start": 159.36,
+   "end": 159.62,
+   "prob": 0.78
+  },
+  {
+   "word": "Iboa,",
+   "start": 160.16,
+   "end": 160.74,
+   "prob": 0.636
+  },
+  {
+   "word": "la",
+   "start": 161.1,
+   "end": 161.24,
+   "prob": 0.987
+  },
+  {
+   "word": "artista",
+   "start": 161.24,
+   "end": 161.62,
+   "prob": 0.995
+  },
+  {
+   "word": "que",
+   "start": 161.62,
+   "end": 161.76,
+   "prob": 0.994
+  },
+  {
+   "word": "abrió",
+   "start": 161.76,
+   "end": 162.02,
+   "prob": 0.996
+  },
+  {
+   "word": "Japón",
+   "start": 162.02,
+   "end": 162.4,
+   "prob": 0.947
+  },
+  {
+   "word": "para",
+   "start": 162.4,
+   "end": 162.6,
+   "prob": 0.998
+  },
+  {
+   "word": "el",
+   "start": 162.6,
+   "end": 162.72,
+   "prob": 0.981
+  },
+  {
+   "word": "K",
+   "start": 162.72,
+   "end": 162.88,
+   "prob": 0.672
+  },
+  {
+   "word": "-pop",
+   "start": 162.88,
+   "end": 163.12,
+   "prob": 0.619
+  },
+  {
+   "word": "cuando",
+   "start": 163.12,
+   "end": 163.44,
+   "prob": 0.969
+  },
+  {
+   "word": "nadie",
+   "start": 163.44,
+   "end": 163.94,
+   "prob": 0.993
+  },
+  {
+   "word": "más",
+   "start": 163.94,
+   "end": 164.26,
+   "prob": 0.962
+  },
+  {
+   "word": "podía.",
+   "start": 164.26,
+   "end": 164.6,
+   "prob": 0.952
+  },
+  {
+   "word": "Sin",
+   "start": 164.6,
+   "end": 165.38,
+   "prob": 0.854
+  },
+  {
+   "word": "ellos,",
+   "start": 165.38,
+   "end": 165.68,
+   "prob": 0.984
+  },
+  {
+   "word": "nada",
+   "start": 166.02,
+   "end": 166.4,
+   "prob": 0.989
+  },
+  {
+   "word": "de",
+   "start": 166.4,
+   "end": 166.58,
+   "prob": 0.996
+  },
+  {
+   "word": "lo",
+   "start": 166.58,
+   "end": 166.66,
+   "prob": 0.977
+  },
+  {
+   "word": "de",
+   "start": 166.66,
+   "end": 166.78,
+   "prob": 0.99
+  },
+  {
+   "word": "arriba",
+   "start": 166.78,
+   "end": 167.06,
+   "prob": 0.997
+  },
+  {
+   "word": "existiría.",
+   "start": 167.06,
+   "end": 167.74,
+   "prob": 0.979
+  },
+  {
+   "word": "Nivel",
+   "start": 168.08,
+   "end": 168.34,
+   "prob": 0.738
+  },
+  {
+   "word": "5,",
+   "start": 168.34,
+   "end": 168.76,
+   "prob": 0.604
+  },
+  {
+   "word": "el",
+   "start": 169.28,
+   "end": 169.38,
+   "prob": 0.591
+  },
+  {
+   "word": "sistema",
+   "start": 169.38,
+   "end": 169.86,
+   "prob": 0.851
+  },
+  {
+   "word": "trainee.",
+   "start": 169.86,
+   "end": 170.28,
+   "prob": 0.387
+  },
+  {
+   "word": "Aquí",
+   "start": 170.92,
+   "end": 171.34,
+   "prob": 0.94
+  },
+  {
+   "word": "el",
+   "start": 171.34,
+   "end": 171.74,
+   "prob": 0.707
+  },
+  {
+   "word": "agua",
+   "start": 171.74,
+   "end": 172.0,
+   "prob": 0.999
+  },
+  {
+   "word": "ya",
+   "start": 172.0,
+   "end": 172.28,
+   "prob": 0.989
+  },
+  {
+   "word": "está",
+   "start": 172.28,
+   "end": 172.54,
+   "prob": 0.959
+  },
+  {
+   "word": "fría.",
+   "start": 172.54,
+   "end": 172.9,
+   "prob": 0.984
+  },
+  {
+   "word": "Antes",
+   "start": 173.44,
+   "end": 173.74,
+   "prob": 0.996
+  },
+  {
+   "word": "de",
+   "start": 173.74,
+   "end": 173.92,
+   "prob": 0.996
+  },
+  {
+   "word": "debutar,",
+   "start": 173.92,
+   "end": 174.44,
+   "prob": 0.994
+  },
+  {
+   "word": "un",
+   "start": 174.74,
+   "end": 174.82,
+   "prob": 0.75
+  },
+  {
+   "word": "idol",
+   "start": 174.82,
+   "end": 175.0,
+   "prob": 0.701
+  },
+  {
+   "word": "pasa",
+   "start": 175.0,
+   "end": 175.36,
+   "prob": 0.995
+  },
+  {
+   "word": "años",
+   "start": 175.36,
+   "end": 175.88,
+   "prob": 0.992
+  },
+  {
+   "word": "dentro",
+   "start": 175.88,
+   "end": 176.2,
+   "prob": 0.988
+  },
+  {
+   "word": "de",
+   "start": 176.2,
+   "end": 176.36,
+   "prob": 0.998
+  },
+  {
+   "word": "una",
+   "start": 176.36,
+   "end": 176.5,
+   "prob": 0.994
+  },
+  {
+   "word": "fábrica",
+   "start": 176.5,
+   "end": 176.94,
+   "prob": 0.992
+  },
+  {
+   "word": "de",
+   "start": 176.94,
+   "end": 177.08,
+   "prob": 0.999
+  },
+  {
+   "word": "estrellas.",
+   "start": 177.08,
+   "end": 177.62,
+   "prob": 0.989
+  },
+  {
+   "word": "Audiciones",
+   "start": 177.96,
+   "end": 178.48,
+   "prob": 0.95
+  },
+  {
+   "word": "con",
+   "start": 178.48,
+   "end": 178.86,
+   "prob": 0.995
+  },
+  {
+   "word": "miles",
+   "start": 178.86,
+   "end": 179.24,
+   "prob": 0.992
+  },
+  {
+   "word": "de",
+   "start": 179.24,
+   "end": 179.46,
+   "prob": 0.994
+  },
+  {
+   "word": "aspirantes",
+   "start": 179.46,
+   "end": 179.94,
+   "prob": 0.998
+  },
+  {
+   "word": "para",
+   "start": 179.94,
+   "end": 180.2,
+   "prob": 0.988
+  },
+  {
+   "word": "unos",
+   "start": 180.2,
+   "end": 180.4,
+   "prob": 0.954
+  },
+  {
+   "word": "pocos",
+   "start": 180.4,
+   "end": 180.88,
+   "prob": 0.996
+  },
+  {
+   "word": "puestos.",
+   "start": 180.88,
+   "end": 181.4,
+   "prob": 0.999
+  },
+  {
+   "word": "Jornadas",
+   "start": 181.88,
+   "end": 182.28,
+   "prob": 0.949
+  },
+  {
+   "word": "de",
+   "start": 182.28,
+   "end": 182.44,
+   "prob": 0.992
+  },
+  {
+   "word": "entrenamiento",
+   "start": 182.44,
+   "end": 183.0,
+   "prob": 0.998
+  },
+  {
+   "word": "de",
+   "start": 183.0,
+   "end": 183.2,
+   "prob": 0.993
+  },
+  {
+   "word": "10,",
+   "start": 183.2,
+   "end": 183.58,
+   "prob": 0.955
+  },
+  {
+   "word": "12",
+   "start": 183.72,
+   "end": 184.06,
+   "prob": 0.983
+  },
+  {
+   "word": "horas.",
+   "start": 184.06,
+   "end": 184.4,
+   "prob": 0.994
+  },
+  {
+   "word": "Canto,",
+   "start": 184.8,
+   "end": 185.2,
+   "prob": 0.899
+  },
+  {
+   "word": "baile,",
+   "start": 185.56,
+   "end": 185.88,
+   "prob": 0.98
+  },
+  {
+   "word": "idiomas,",
+   "start": 186.18,
+   "end": 186.68,
+   "prob": 0.998
+  },
+  {
+   "word": "modales.",
+   "start": 186.98,
+   "end": 187.4,
+   "prob": 0.875
+  },
+  {
+   "word": "Dietas",
+   "start": 187.92,
+   "end": 188.24,
+   "prob": 0.908
+  },
+  {
+   "word": "controladas,",
+   "start": 188.24,
+   "end": 188.9,
+   "prob": 0.995
+  },
+  {
+   "word": "peso",
+   "start": 189.26,
+   "end": 189.48,
+   "prob": 0.985
+  },
+  {
+   "word": "vigilado,",
+   "start": 189.48,
+   "end": 190.08,
+   "prob": 0.978
+  },
+  {
+   "word": "dormitorios",
+   "start": 190.44,
+   "end": 190.98,
+   "prob": 0.991
+  },
+  {
+   "word": "compartidos",
+   "start": 190.98,
+   "end": 191.66,
+   "prob": 0.996
+  },
+  {
+   "word": "y",
+   "start": 191.66,
+   "end": 192.0,
+   "prob": 0.885
+  },
+  {
+   "word": "una",
+   "start": 192.0,
+   "end": 192.22,
+   "prob": 0.988
+  },
+  {
+   "word": "regla",
+   "start": 192.22,
+   "end": 192.66,
+   "prob": 0.983
+  },
+  {
+   "word": "de",
+   "start": 192.66,
+   "end": 192.82,
+   "prob": 0.999
+  },
+  {
+   "word": "oro.",
+   "start": 192.82,
+   "end": 193.0,
+   "prob": 0.99
+  },
+  {
+   "word": "Nada",
+   "start": 193.0,
+   "end": 193.78,
+   "prob": 0.494
+  },
+  {
+   "word": "de",
+   "start": 193.78,
+   "end": 194.08,
+   "prob": 0.984
+  },
+  {
+   "word": "parejas.",
+   "start": 194.08,
+   "end": 194.5,
+   "prob": 0.976
+  },
+  {
+   "word": "La",
+   "start": 195.0,
+   "end": 195.2,
+   "prob": 0.97
+  },
+  {
+   "word": "mayoría",
+   "start": 195.2,
+   "end": 195.52,
+   "prob": 0.996
+  },
+  {
+   "word": "nunca",
+   "start": 195.52,
+   "end": 195.96,
+   "prob": 0.993
+  },
+  {
+   "word": "debutan.",
+   "start": 195.96,
+   "end": 196.52,
+   "prob": 0.835
+  },
+  {
+   "word": "Entran",
+   "start": 196.88,
+   "end": 197.18,
+   "prob": 0.955
+  },
+  {
+   "word": "a",
+   "start": 197.18,
+   "end": 197.32,
+   "prob": 0.977
+  },
+  {
+   "word": "los",
+   "start": 197.32,
+   "end": 197.42,
+   "prob": 0.984
+  },
+  {
+   "word": "11,",
+   "start": 197.42,
+   "end": 197.8,
+   "prob": 0.894
+  },
+  {
+   "word": "12,",
+   "start": 198.0,
+   "end": 198.26,
+   "prob": 0.982
+  },
+  {
+   "word": "13",
+   "start": 198.6,
+   "end": 198.9,
+   "prob": 0.993
+  },
+  {
+   "word": "años",
+   "start": 198.9,
+   "end": 199.26,
+   "prob": 0.993
+  },
+  {
+   "word": "y",
+   "start": 199.26,
+   "end": 199.72,
+   "prob": 0.757
+  },
+  {
+   "word": "solo",
+   "start": 199.72,
+   "end": 199.94,
+   "prob": 0.623
+  },
+  {
+   "word": "una",
+   "start": 199.94,
+   "end": 200.18,
+   "prob": 0.99
+  },
+  {
+   "word": "fracción",
+   "start": 200.18,
+   "end": 200.72,
+   "prob": 0.954
+  },
+  {
+   "word": "llega",
+   "start": 200.72,
+   "end": 201.02,
+   "prob": 0.973
+  },
+  {
+   "word": "al",
+   "start": 201.02,
+   "end": 201.2,
+   "prob": 0.976
+  },
+  {
+   "word": "escenario.",
+   "start": 201.2,
+   "end": 201.62,
+   "prob": 0.998
+  },
+  {
+   "word": "Lo",
+   "start": 202.18,
+   "end": 202.3,
+   "prob": 0.969
+  },
+  {
+   "word": "que",
+   "start": 202.3,
+   "end": 202.42,
+   "prob": 0.998
+  },
+  {
+   "word": "ves",
+   "start": 202.42,
+   "end": 202.58,
+   "prob": 0.897
+  },
+  {
+   "word": "en",
+   "start": 202.58,
+   "end": 202.8,
+   "prob": 0.995
+  },
+  {
+   "word": "3",
+   "start": 202.8,
+   "end": 203.06,
+   "prob": 0.601
+  },
+  {
+   "word": "minutos",
+   "start": 203.06,
+   "end": 203.38,
+   "prob": 0.97
+  },
+  {
+   "word": "de",
+   "start": 203.38,
+   "end": 203.6,
+   "prob": 0.967
+  },
+  {
+   "word": "videoclip",
+   "start": 203.6,
+   "end": 204.12,
+   "prob": 0.992
+  },
+  {
+   "word": "costó",
+   "start": 204.12,
+   "end": 204.74,
+   "prob": 0.956
+  },
+  {
+   "word": "años",
+   "start": 204.74,
+   "end": 205.16,
+   "prob": 0.978
+  },
+  {
+   "word": "de",
+   "start": 205.16,
+   "end": 205.42,
+   "prob": 0.993
+  },
+  {
+   "word": "vida",
+   "start": 205.42,
+   "end": 205.68,
+   "prob": 0.998
+  },
+  {
+   "word": "que",
+   "start": 205.68,
+   "end": 205.9,
+   "prob": 0.98
+  },
+  {
+   "word": "nadie",
+   "start": 205.9,
+   "end": 206.3,
+   "prob": 0.997
+  },
+  {
+   "word": "grabó.",
+   "start": 206.3,
+   "end": 206.78,
+   "prob": 0.915
+  },
+  {
+   "word": "Nivel",
+   "start": 207.08,
+   "end": 207.3,
+   "prob": 0.554
+  },
+  {
+   "word": "6,",
+   "start": 207.3,
+   "end": 207.72,
+   "prob": 0.9
+  },
+  {
+   "word": "la",
+   "start": 208.18,
+   "end": 208.4,
+   "prob": 0.62
+  },
+  {
+   "word": "deuda.",
+   "start": 208.4,
+   "end": 208.82,
+   "prob": 0.943
+  },
+  {
+   "word": "Debutar",
+   "start": 209.56,
+   "end": 210.0,
+   "prob": 0.763
+  },
+  {
+   "word": "no",
+   "start": 210.0,
+   "end": 210.24,
+   "prob": 0.987
+  },
+  {
+   "word": "significa",
+   "start": 210.24,
+   "end": 210.72,
+   "prob": 0.998
+  },
+  {
+   "word": "ganar",
+   "start": 210.72,
+   "end": 211.18,
+   "prob": 0.989
+  },
+  {
+   "word": "dinero.",
+   "start": 211.18,
+   "end": 211.48,
+   "prob": 0.998
+  },
+  {
+   "word": "Significa",
+   "start": 211.94,
+   "end": 212.62,
+   "prob": 0.988
+  },
+  {
+   "word": "empezar",
+   "start": 212.62,
+   "end": 213.26,
+   "prob": 0.922
+  },
+  {
+   "word": "a",
+   "start": 213.26,
+   "end": 213.48,
+   "prob": 0.995
+  },
+  {
+   "word": "pagar.",
+   "start": 213.48,
+   "end": 213.74,
+   "prob": 0.987
+  },
+  {
+   "word": "Las",
+   "start": 214.34,
+   "end": 214.54,
+   "prob": 0.993
+  },
+  {
+   "word": "agencias",
+   "start": 214.54,
+   "end": 214.94,
+   "prob": 0.994
+  },
+  {
+   "word": "descuentan",
+   "start": 214.94,
+   "end": 215.54,
+   "prob": 0.889
+  },
+  {
+   "word": "de",
+   "start": 215.54,
+   "end": 215.66,
+   "prob": 0.99
+  },
+  {
+   "word": "las",
+   "start": 215.66,
+   "end": 215.78,
+   "prob": 0.978
+  },
+  {
+   "word": "ganancias",
+   "start": 215.78,
+   "end": 216.18,
+   "prob": 0.989
+  },
+  {
+   "word": "del",
+   "start": 216.18,
+   "end": 216.36,
+   "prob": 0.953
+  },
+  {
+   "word": "artista",
+   "start": 216.36,
+   "end": 216.82,
+   "prob": 0.994
+  },
+  {
+   "word": "los",
+   "start": 216.82,
+   "end": 217.2,
+   "prob": 0.855
+  },
+  {
+   "word": "años",
+   "start": 217.2,
+   "end": 217.46,
+   "prob": 0.999
+  },
+  {
+   "word": "de",
+   "start": 217.46,
+   "end": 217.64,
+   "prob": 0.997
+  },
+  {
+   "word": "entrenamiento,",
+   "start": 217.64,
+   "end": 218.3,
+   "prob": 0.998
+  },
+  {
+   "word": "la",
+   "start": 218.68,
+   "end": 218.76,
+   "prob": 0.987
+  },
+  {
+   "word": "ropa,",
+   "start": 218.76,
+   "end": 219.14,
+   "prob": 0.992
+  },
+  {
+   "word": "los",
+   "start": 219.48,
+   "end": 219.58,
+   "prob": 0.989
+  },
+  {
+   "word": "videoclips,",
+   "start": 219.58,
+   "end": 220.22,
+   "prob": 0.974
+  },
+  {
+   "word": "hasta",
+   "start": 220.48,
+   "end": 220.82,
+   "prob": 0.977
+  },
+  {
+   "word": "las",
+   "start": 220.82,
+   "end": 220.98,
+   "prob": 0.943
+  },
+  {
+   "word": "cirugías.",
+   "start": 220.98,
+   "end": 221.48,
+   "prob": 0.945
+  },
+  {
+   "word": "En",
+   "start": 221.48,
+   "end": 222.24,
+   "prob": 0.757
+  },
+  {
+   "word": "2009,",
+   "start": 222.24,
+   "end": 222.76,
+   "prob": 0.974
+  },
+  {
+   "word": "3",
+   "start": 223.16,
+   "end": 223.44,
+   "prob": 0.278
+  },
+  {
+   "word": "miembros",
+   "start": 223.44,
+   "end": 223.86,
+   "prob": 0.981
+  },
+  {
+   "word": "de",
+   "start": 223.86,
+   "end": 224.02,
+   "prob": 0.981
+  },
+  {
+   "word": "TVXQ",
+   "start": 224.02,
+   "end": 224.86,
+   "prob": 0.928
+  },
+  {
+   "word": "demandaron",
+   "start": 224.86,
+   "end": 225.64,
+   "prob": 0.935
+  },
+  {
+   "word": "a",
+   "start": 225.64,
+   "end": 225.8,
+   "prob": 0.987
+  },
+  {
+   "word": "su",
+   "start": 225.8,
+   "end": 225.88,
+   "prob": 0.997
+  },
+  {
+   "word": "agencia",
+   "start": 225.88,
+   "end": 226.24,
+   "prob": 0.991
+  },
+  {
+   "word": "por",
+   "start": 226.24,
+   "end": 226.46,
+   "prob": 0.992
+  },
+  {
+   "word": "contratos",
+   "start": 226.46,
+   "end": 226.92,
+   "prob": 0.967
+  },
+  {
+   "word": "de",
+   "start": 226.92,
+   "end": 227.12,
+   "prob": 0.993
+  },
+  {
+   "word": "13",
+   "start": 227.12,
+   "end": 227.5,
+   "prob": 0.969
+  },
+  {
+   "word": "años",
+   "start": 227.5,
+   "end": 227.86,
+   "prob": 0.988
+  },
+  {
+   "word": "que",
+   "start": 227.86,
+   "end": 228.28,
+   "prob": 0.863
+  },
+  {
+   "word": "la",
+   "start": 228.28,
+   "end": 228.4,
+   "prob": 0.995
+  },
+  {
+   "word": "prensa",
+   "start": 228.4,
+   "end": 228.76,
+   "prob": 0.98
+  },
+  {
+   "word": "coreana",
+   "start": 228.76,
+   "end": 229.1,
+   "prob": 0.953
+  },
+  {
+   "word": "llamó,",
+   "start": 229.1,
+   "end": 229.56,
+   "prob": 0.976
+  },
+  {
+   "word": "sin",
+   "start": 229.74,
+   "end": 229.9,
+   "prob": 0.961
+  },
+  {
+   "word": "metáforas,",
+   "start": 229.9,
+   "end": 230.48,
+   "prob": 0.994
+  },
+  {
+   "word": "contratos",
+   "start": 230.82,
+   "end": 231.48,
+   "prob": 0.522
+  },
+  {
+   "word": "esclavos.",
+   "start": 231.48,
+   "end": 232.14,
+   "prob": 0.978
+  },
+  {
+   "word": "El",
+   "start": 232.68,
+   "end": 232.86,
+   "prob": 0.984
+  },
+  {
+   "word": "escándalo",
+   "start": 232.86,
+   "end": 233.34,
+   "prob": 0.99
+  },
+  {
+   "word": "obligó",
+   "start": 233.34,
+   "end": 233.86,
+   "prob": 0.968
+  },
+  {
+   "word": "a",
+   "start": 233.86,
+   "end": 233.94,
+   "prob": 0.894
+  },
+  {
+   "word": "limitar",
+   "start": 233.94,
+   "end": 234.3,
+   "prob": 0.982
+  },
+  {
+   "word": "los",
+   "start": 234.3,
+   "end": 234.46,
+   "prob": 0.988
+  },
+  {
+   "word": "contratos",
+   "start": 234.46,
+   "end": 234.98,
+   "prob": 0.992
+  },
+  {
+   "word": "a",
+   "start": 234.98,
+   "end": 235.24,
+   "prob": 0.991
+  },
+  {
+   "word": "7",
+   "start": 235.24,
+   "end": 235.54,
+   "prob": 0.875
+  },
+  {
+   "word": "años.",
+   "start": 235.54,
+   "end": 235.94,
+   "prob": 0.993
+  },
+  {
+   "word": "De",
+   "start": 236.44,
+   "end": 236.62,
+   "prob": 0.98
+  },
+  {
+   "word": "ahí,",
+   "start": 236.62,
+   "end": 236.82,
+   "prob": 0.981
+  },
+  {
+   "word": "nació",
+   "start": 237.08,
+   "end": 237.38,
+   "prob": 0.97
+  },
+  {
+   "word": "la",
+   "start": 237.38,
+   "end": 237.52,
+   "prob": 0.996
+  },
+  {
+   "word": "famosa",
+   "start": 237.52,
+   "end": 238.0,
+   "prob": 0.999
+  },
+  {
+   "word": "maldición",
+   "start": 238.0,
+   "end": 238.48,
+   "prob": 0.932
+  },
+  {
+   "word": "de",
+   "start": 238.48,
+   "end": 238.66,
+   "prob": 0.997
+  },
+  {
+   "word": "los",
+   "start": 238.66,
+   "end": 238.8,
+   "prob": 0.991
+  },
+  {
+   "word": "7",
+   "start": 238.8,
+   "end": 239.08,
+   "prob": 0.943
+  },
+  {
+   "word": "años,",
+   "start": 239.08,
+   "end": 239.46,
+   "prob": 0.985
+  },
+  {
+   "word": "el",
+   "start": 239.92,
+   "end": 240.06,
+   "prob": 0.985
+  },
+  {
+   "word": "momento",
+   "start": 240.06,
+   "end": 240.38,
+   "prob": 0.999
+  },
+  {
+   "word": "en",
+   "start": 240.38,
+   "end": 240.6,
+   "prob": 0.996
+  },
+  {
+   "word": "que",
+   "start": 240.6,
+   "end": 240.66,
+   "prob": 0.991
+  },
+  {
+   "word": "la",
+   "start": 240.66,
+   "end": 240.8,
+   "prob": 0.993
+  },
+  {
+   "word": "mayoría",
+   "start": 240.8,
+   "end": 241.14,
+   "prob": 0.995
+  },
+  {
+   "word": "de",
+   "start": 241.14,
+   "end": 241.36,
+   "prob": 0.998
+  },
+  {
+   "word": "los",
+   "start": 241.36,
+   "end": 241.48,
+   "prob": 0.984
+  },
+  {
+   "word": "grupos",
+   "start": 241.48,
+   "end": 241.78,
+   "prob": 0.993
+  },
+  {
+   "word": "se",
+   "start": 241.78,
+   "end": 242.02,
+   "prob": 0.998
+  },
+  {
+   "word": "separa.",
+   "start": 242.02,
+   "end": 242.54,
+   "prob": 0.979
+  },
+  {
+   "word": "Y",
+   "start": 242.8,
+   "end": 242.96,
+   "prob": 0.985
+  },
+  {
+   "word": "las",
+   "start": 242.96,
+   "end": 243.14,
+   "prob": 0.928
+  },
+  {
+   "word": "salidas",
+   "start": 243.14,
+   "end": 243.42,
+   "prob": 0.987
+  },
+  {
+   "word": "forzadas,",
+   "start": 243.42,
+   "end": 243.98,
+   "prob": 0.989
+  },
+  {
+   "word": "como",
+   "start": 244.2,
+   "end": 244.42,
+   "prob": 0.997
+  },
+  {
+   "word": "la",
+   "start": 244.42,
+   "end": 244.56,
+   "prob": 0.984
+  },
+  {
+   "word": "de",
+   "start": 244.56,
+   "end": 244.68,
+   "prob": 0.996
+  },
+  {
+   "word": "Jessica",
+   "start": 244.68,
+   "end": 245.08,
+   "prob": 0.86
+  },
+  {
+   "word": "de",
+   "start": 245.08,
+   "end": 245.28,
+   "prob": 0.463
+  },
+  {
+   "word": "Girls",
+   "start": 245.28,
+   "end": 245.52,
+   "prob": 0.914
+  },
+  {
+   "word": "Generation",
+   "start": 245.52,
+   "end": 246.06,
+   "prob": 0.778
+  },
+  {
+   "word": "o",
+   "start": 246.06,
+   "end": 246.54,
+   "prob": 0.582
+  },
+  {
+   "word": "la",
+   "start": 246.54,
+   "end": 246.58,
+   "prob": 0.963
+  },
+  {
+   "word": "de",
+   "start": 246.58,
+   "end": 246.74,
+   "prob": 0.997
+  },
+  {
+   "word": "Wonho",
+   "start": 246.74,
+   "end": 247.14,
+   "prob": 0.9
+  },
+  {
+   "word": "de",
+   "start": 247.14,
+   "end": 247.34,
+   "prob": 0.974
+  },
+  {
+   "word": "Monster",
+   "start": 247.34,
+   "end": 247.56,
+   "prob": 0.406
+  },
+  {
+   "word": "X,",
+   "start": 247.56,
+   "end": 247.98,
+   "prob": 0.691
+  },
+  {
+   "word": "mostraron",
+   "start": 248.28,
+   "end": 248.8,
+   "prob": 0.853
+  },
+  {
+   "word": "que",
+   "start": 248.8,
+   "end": 248.92,
+   "prob": 0.995
+  },
+  {
+   "word": "ni",
+   "start": 248.92,
+   "end": 249.1,
+   "prob": 0.985
+  },
+  {
+   "word": "siquiera",
+   "start": 249.1,
+   "end": 249.54,
+   "prob": 0.998
+  },
+  {
+   "word": "el",
+   "start": 249.54,
+   "end": 249.72,
+   "prob": 0.989
+  },
+  {
+   "word": "éxito",
+   "start": 249.72,
+   "end": 250.08,
+   "prob": 0.994
+  },
+  {
+   "word": "te",
+   "start": 250.08,
+   "end": 250.22,
+   "prob": 0.994
+  },
+  {
+   "word": "protege.",
+   "start": 250.22,
+   "end": 250.68,
+   "prob": 0.974
+  },
+  {
+   "word": "Nivel",
+   "start": 250.68,
+   "end": 251.36,
+   "prob": 0.453
+  },
+  {
+   "word": "7,",
+   "start": 251.36,
+   "end": 251.82,
+   "prob": 0.923
+  },
+  {
+   "word": "los",
+   "start": 252.22,
+   "end": 252.5,
+   "prob": 0.263
+  },
+  {
+   "word": "escándalos.",
+   "start": 252.5,
+   "end": 253.74,
+   "prob": 0.962
+  },
+  {
+   "word": "En",
+   "start": 253.84,
+   "end": 254.08,
+   "prob": 0.982
+  },
+  {
+   "word": "2019",
+   "start": 254.08,
+   "end": 254.82,
+   "prob": 0.986
+  },
+  {
+   "word": "se",
+   "start": 254.82,
+   "end": 255.14,
+   "prob": 0.889
+  },
+  {
+   "word": "descubrió",
+   "start": 255.14,
+   "end": 255.58,
+   "prob": 0.998
+  },
+  {
+   "word": "que",
+   "start": 255.58,
+   "end": 255.7,
+   "prob": 0.998
+  },
+  {
+   "word": "los",
+   "start": 255.7,
+   "end": 255.86,
+   "prob": 0.997
+  },
+  {
+   "word": "votos",
+   "start": 255.86,
+   "end": 256.18,
+   "prob": 0.999
+  },
+  {
+   "word": "del",
+   "start": 256.18,
+   "end": 256.32,
+   "prob": 0.984
+  },
+  {
+   "word": "programa",
+   "start": 256.32,
+   "end": 256.72,
+   "prob": 0.989
+  },
+  {
+   "word": "Produce",
+   "start": 256.72,
+   "end": 257.32,
+   "prob": 0.783
+  },
+  {
+   "word": "101",
+   "start": 257.32,
+   "end": 257.82,
+   "prob": 0.786
+  },
+  {
+   "word": "habían",
+   "start": 257.82,
+   "end": 258.38,
+   "prob": 0.971
+  },
+  {
+   "word": "sido",
+   "start": 258.38,
+   "end": 258.78,
+   "prob": 0.999
+  },
+  {
+   "word": "manipulados.",
+   "start": 258.78,
+   "end": 259.44,
+   "prob": 0.998
+  },
+  {
+   "word": "Productores",
+   "start": 259.86,
+   "end": 260.44,
+   "prob": 0.799
+  },
+  {
+   "word": "alteraron",
+   "start": 260.44,
+   "end": 260.98,
+   "prob": 0.995
+  },
+  {
+   "word": "los",
+   "start": 260.98,
+   "end": 261.14,
+   "prob": 0.997
+  },
+  {
+   "word": "resultados",
+   "start": 261.14,
+   "end": 261.52,
+   "prob": 0.998
+  },
+  {
+   "word": "finales",
+   "start": 261.52,
+   "end": 262.32,
+   "prob": 0.997
+  },
+  {
+   "word": "y",
+   "start": 262.32,
+   "end": 262.42,
+   "prob": 0.968
+  },
+  {
+   "word": "destruyeron",
+   "start": 262.42,
+   "end": 263.02,
+   "prob": 0.995
+  },
+  {
+   "word": "la",
+   "start": 263.02,
+   "end": 263.14,
+   "prob": 0.997
+  },
+  {
+   "word": "carrera",
+   "start": 263.14,
+   "end": 263.48,
+   "prob": 0.997
+  },
+  {
+   "word": "de",
+   "start": 263.48,
+   "end": 263.6,
+   "prob": 0.999
+  },
+  {
+   "word": "aprendices",
+   "start": 263.6,
+   "end": 264.1,
+   "prob": 0.991
+  },
+  {
+   "word": "que",
+   "start": 264.1,
+   "end": 264.32,
+   "prob": 0.998
+  },
+  {
+   "word": "habían",
+   "start": 264.32,
+   "end": 264.6,
+   "prob": 0.994
+  },
+  {
+   "word": "ganado",
+   "start": 264.6,
+   "end": 264.94,
+   "prob": 0.998
+  },
+  {
+   "word": "su",
+   "start": 264.94,
+   "end": 265.14,
+   "prob": 0.937
+  },
+  {
+   "word": "puesto",
+   "start": 265.14,
+   "end": 265.48,
+   "prob": 0.995
+  },
+  {
+   "word": "limpiamente.",
+   "start": 265.48,
+   "end": 266.34,
+   "prob": 0.987
+  },
+  {
+   "word": "El",
+   "start": 266.8,
+   "end": 266.96,
+   "prob": 0.985
+  },
+  {
+   "word": "grupo",
+   "start": 266.96,
+   "end": 267.22,
+   "prob": 0.944
+  },
+  {
+   "word": "X1",
+   "start": 267.22,
+   "end": 267.8,
+   "prob": 0.765
+  },
+  {
+   "word": "se",
+   "start": 267.8,
+   "end": 268.06,
+   "prob": 0.992
+  },
+  {
+   "word": "disolvió",
+   "start": 268.06,
+   "end": 268.52,
+   "prob": 0.988
+  },
+  {
+   "word": "a",
+   "start": 268.52,
+   "end": 268.6,
+   "prob": 0.995
+  },
+  {
+   "word": "los",
+   "start": 268.6,
+   "end": 268.72,
+   "prob": 0.997
+  },
+  {
+   "word": "5",
+   "start": 268.72,
+   "end": 269.04,
+   "prob": 0.368
+  },
+  {
+   "word": "meses",
+   "start": 269.04,
+   "end": 269.42,
+   "prob": 0.999
+  },
+  {
+   "word": "de",
+   "start": 269.42,
+   "end": 269.6,
+   "prob": 0.994
+  },
+  {
+   "word": "debutar.",
+   "start": 269.6,
+   "end": 270.08,
+   "prob": 0.987
+  },
+  {
+   "word": "El",
+   "start": 270.42,
+   "end": 270.58,
+   "prob": 0.989
+  },
+  {
+   "word": "Sahaegi,",
+   "start": 270.58,
+   "end": 271.24,
+   "prob": 0.654
+  },
+  {
+   "word": "la",
+   "start": 271.52,
+   "end": 271.62,
+   "prob": 0.992
+  },
+  {
+   "word": "compra",
+   "start": 271.62,
+   "end": 271.86,
+   "prob": 0.966
+  },
+  {
+   "word": "masiva",
+   "start": 271.86,
+   "end": 272.3,
+   "prob": 0.995
+  },
+  {
+   "word": "de",
+   "start": 272.3,
+   "end": 272.44,
+   "prob": 0.998
+  },
+  {
+   "word": "álbumes",
+   "start": 272.44,
+   "end": 272.86,
+   "prob": 0.984
+  },
+  {
+   "word": "para",
+   "start": 272.86,
+   "end": 273.04,
+   "prob": 0.996
+  },
+  {
+   "word": "inflar",
+   "start": 273.04,
+   "end": 273.3,
+   "prob": 0.936
+  },
+  {
+   "word": "listas,",
+   "start": 273.3,
+   "end": 273.8,
+   "prob": 0.988
+  },
+  {
+   "word": "lleva",
+   "start": 274.08,
+   "end": 274.28,
+   "prob": 0.994
+  },
+  {
+   "word": "décadas",
+   "start": 274.28,
+   "end": 274.8,
+   "prob": 0.765
+  },
+  {
+   "word": "siendo",
+   "start": 274.8,
+   "end": 275.1,
+   "prob": 0.86
+  },
+  {
+   "word": "un",
+   "start": 275.1,
+   "end": 275.26,
+   "prob": 0.988
+  },
+  {
+   "word": "secreto",
+   "start": 275.26,
+   "end": 275.72,
+   "prob": 0.995
+  },
+  {
+   "word": "a",
+   "start": 275.72,
+   "end": 275.82,
+   "prob": 0.999
+  },
+  {
+   "word": "voces.",
+   "start": 275.82,
+   "end": 276.14,
+   "prob": 0.99
+  },
+  {
+   "word": "Y",
+   "start": 276.14,
+   "end": 276.66,
+   "prob": 0.453
+  },
+  {
+   "word": "en",
+   "start": 276.66,
+   "end": 276.8,
+   "prob": 0.97
+  },
+  {
+   "word": "2019,",
+   "start": 276.8,
+   "end": 277.48,
+   "prob": 0.976
+  },
+  {
+   "word": "el",
+   "start": 278.06,
+   "end": 278.1,
+   "prob": 0.958
+  },
+  {
+   "word": "caso",
+   "start": 278.1,
+   "end": 278.34,
+   "prob": 0.986
+  },
+  {
+   "word": "Burning",
+   "start": 278.34,
+   "end": 278.74,
+   "prob": 0.902
+  },
+  {
+   "word": "Sun",
+   "start": 278.74,
+   "end": 279.1,
+   "prob": 0.982
+  },
+  {
+   "word": "destapó",
+   "start": 279.1,
+   "end": 279.72,
+   "prob": 0.97
+  },
+  {
+   "word": "una",
+   "start": 279.72,
+   "end": 279.88,
+   "prob": 0.991
+  },
+  {
+   "word": "red",
+   "start": 279.88,
+   "end": 280.14,
+   "prob": 0.991
+  },
+  {
+   "word": "de",
+   "start": 280.14,
+   "end": 280.28,
+   "prob": 0.996
+  },
+  {
+   "word": "corrupción,",
+   "start": 280.28,
+   "end": 280.8,
+   "prob": 0.996
+  },
+  {
+   "word": "sobornos",
+   "start": 281.12,
+   "end": 281.72,
+   "prob": 0.923
+  },
+  {
+   "word": "y",
+   "start": 281.72,
+   "end": 281.94,
+   "prob": 0.946
+  },
+  {
+   "word": "cámaras",
+   "start": 281.94,
+   "end": 282.38,
+   "prob": 0.998
+  },
+  {
+   "word": "ocultas",
+   "start": 282.38,
+   "end": 282.82,
+   "prob": 0.998
+  },
+  {
+   "word": "alrededor",
+   "start": 282.82,
+   "end": 283.1,
+   "prob": 0.98
+  },
+  {
+   "word": "de",
+   "start": 283.1,
+   "end": 283.52,
+   "prob": 0.994
+  },
+  {
+   "word": "un",
+   "start": 283.52,
+   "end": 283.6,
+   "prob": 0.994
+  },
+  {
+   "word": "club",
+   "start": 283.6,
+   "end": 283.78,
+   "prob": 0.985
+  },
+  {
+   "word": "de",
+   "start": 283.78,
+   "end": 283.94,
+   "prob": 0.991
+  },
+  {
+   "word": "Gangnam",
+   "start": 283.94,
+   "end": 284.32,
+   "prob": 0.935
+  },
+  {
+   "word": "que",
+   "start": 284.32,
+   "end": 284.62,
+   "prob": 0.775
+  },
+  {
+   "word": "salpicó",
+   "start": 284.62,
+   "end": 285.12,
+   "prob": 0.848
+  },
+  {
+   "word": "a",
+   "start": 285.12,
+   "end": 285.28,
+   "prob": 0.995
+  },
+  {
+   "word": "idols,",
+   "start": 285.28,
+   "end": 285.54,
+   "prob": 0.826
+  },
+  {
+   "word": "empresarios",
+   "start": 285.88,
+   "end": 286.44,
+   "prob": 0.997
+  },
+  {
+   "word": "y",
+   "start": 286.44,
+   "end": 286.72,
+   "prob": 0.972
+  },
+  {
+   "word": "policías.",
+   "start": 286.72,
+   "end": 287.26,
+   "prob": 0.988
+  },
+  {
+   "word": "Sumale",
+   "start": 287.74,
+   "end": 288.04,
+   "prob": 0.531
+  },
+  {
+   "word": "las",
+   "start": 288.04,
+   "end": 288.24,
+   "prob": 0.892
+  },
+  {
+   "word": "Sahaegi,",
+   "start": 288.24,
+   "end": 288.76,
+   "prob": 0.015
+  },
+  {
+   "word": "fans",
+   "start": 288.96,
+   "end": 289.36,
+   "prob": 0.973
+  },
+  {
+   "word": "que",
+   "start": 289.36,
+   "end": 289.52,
+   "prob": 0.994
+  },
+  {
+   "word": "acosan",
+   "start": 289.52,
+   "end": 289.9,
+   "prob": 0.901
+  },
+  {
+   "word": "a",
+   "start": 289.9,
+   "end": 290.0,
+   "prob": 0.995
+  },
+  {
+   "word": "los",
+   "start": 290.0,
+   "end": 290.1,
+   "prob": 0.988
+  },
+  {
+   "word": "artistas",
+   "start": 290.1,
+   "end": 290.54,
+   "prob": 0.993
+  },
+  {
+   "word": "en",
+   "start": 290.54,
+   "end": 290.7,
+   "prob": 0.992
+  },
+  {
+   "word": "sus",
+   "start": 290.7,
+   "end": 290.84,
+   "prob": 0.993
+  },
+  {
+   "word": "casas",
+   "start": 290.84,
+   "end": 291.28,
+   "prob": 0.998
+  },
+  {
+   "word": "y",
+   "start": 291.28,
+   "end": 291.62,
+   "prob": 0.555
+  },
+  {
+   "word": "a",
+   "start": 291.62,
+   "end": 291.74,
+   "prob": 0.826
+  },
+  {
+   "word": "Dispatch,",
+   "start": 291.74,
+   "end": 292.22,
+   "prob": 0.839
+  },
+  {
+   "word": "el",
+   "start": 292.62,
+   "end": 292.72,
+   "prob": 0.987
+  },
+  {
+   "word": "medio",
+   "start": 292.72,
+   "end": 292.92,
+   "prob": 0.986
+  },
+  {
+   "word": "que",
+   "start": 292.92,
+   "end": 293.1,
+   "prob": 0.996
+  },
+  {
+   "word": "convierte",
+   "start": 293.1,
+   "end": 293.52,
+   "prob": 0.993
+  },
+  {
+   "word": "la",
+   "start": 293.52,
+   "end": 293.68,
+   "prob": 0.986
+  },
+  {
+   "word": "vida",
+   "start": 293.68,
+   "end": 293.86,
+   "prob": 0.998
+  },
+  {
+   "word": "privada",
+   "start": 293.86,
+   "end": 294.32,
+   "prob": 0.997
+  },
+  {
+   "word": "de",
+   "start": 294.32,
+   "end": 294.44,
+   "prob": 0.996
+  },
+  {
+   "word": "los",
+   "start": 294.44,
+   "end": 294.56,
+   "prob": 0.989
+  },
+  {
+   "word": "idols",
+   "start": 294.56,
+   "end": 294.9,
+   "prob": 0.935
+  },
+  {
+   "word": "en",
+   "start": 294.9,
+   "end": 295.2,
+   "prob": 0.993
+  },
+  {
+   "word": "espectáculo.",
+   "start": 295.2,
+   "end": 295.9,
+   "prob": 0.995
+  },
+  {
+   "word": "Aquí,",
+   "start": 296.32,
+   "end": 296.64,
+   "prob": 0.932
+  },
+  {
+   "word": "el",
+   "start": 297.04,
+   "end": 297.16,
+   "prob": 0.965
+  },
+  {
+   "word": "iceberg",
+   "start": 297.16,
+   "end": 297.44,
+   "prob": 0.743
+  },
+  {
+   "word": "ya",
+   "start": 297.44,
+   "end": 297.78,
+   "prob": 0.98
+  },
+  {
+   "word": "no",
+   "start": 297.78,
+   "end": 297.98,
+   "prob": 0.994
+  },
+  {
+   "word": "es",
+   "start": 297.98,
+   "end": 298.16,
+   "prob": 0.998
+  },
+  {
+   "word": "música,",
+   "start": 298.16,
+   "end": 298.58,
+   "prob": 0.967
+  },
+  {
+   "word": "es",
+   "start": 299.0,
+   "end": 299.24,
+   "prob": 0.98
+  },
+  {
+   "word": "poder.",
+   "start": 299.24,
+   "end": 299.6,
+   "prob": 0.969
+  },
+  {
+   "word": "Nivel",
+   "start": 300.02,
+   "end": 300.24,
+   "prob": 0.783
+  },
+  {
+   "word": "8,",
+   "start": 300.24,
+   "end": 300.68,
+   "prob": 0.857
+  },
+  {
+   "word": "el",
+   "start": 301.28,
+   "end": 301.38,
+   "prob": 0.378
+  },
+  {
+   "word": "costo",
+   "start": 301.38,
+   "end": 301.88,
+   "prob": 0.977
+  },
+  {
+   "word": "humano.",
+   "start": 301.88,
+   "end": 302.26,
+   "prob": 0.998
+  },
+  {
+   "word": "Este",
+   "start": 302.92,
+   "end": 303.18,
+   "prob": 0.918
+  },
+  {
+   "word": "es",
+   "start": 303.18,
+   "end": 303.54,
+   "prob": 0.958
+  },
+  {
+   "word": "el",
+   "start": 303.54,
+   "end": 303.68,
+   "prob": 0.997
+  },
+  {
+   "word": "nivel",
+   "start": 303.68,
+   "end": 303.94,
+   "prob": 0.997
+  },
+  {
+   "word": "más",
+   "start": 303.94,
+   "end": 304.38,
+   "prob": 0.983
+  },
+  {
+   "word": "duro.",
+   "start": 304.38,
+   "end": 304.68,
+   "prob": 0.998
+  },
+  {
+   "word": "La",
+   "start": 304.68,
+   "end": 305.32,
+   "prob": 0.87
+  },
+  {
+   "word": "presión",
+   "start": 305.32,
+   "end": 305.66,
+   "prob": 0.986
+  },
+  {
+   "word": "por",
+   "start": 305.66,
+   "end": 305.84,
+   "prob": 0.994
+  },
+  {
+   "word": "la",
+   "start": 305.84,
+   "end": 305.96,
+   "prob": 0.997
+  },
+  {
+   "word": "perfección,",
+   "start": 305.96,
+   "end": 306.54,
+   "prob": 0.991
+  },
+  {
+   "word": "el",
+   "start": 306.92,
+   "end": 307.04,
+   "prob": 0.996
+  },
+  {
+   "word": "acoso",
+   "start": 307.04,
+   "end": 307.36,
+   "prob": 0.987
+  },
+  {
+   "word": "en",
+   "start": 307.36,
+   "end": 307.56,
+   "prob": 0.996
+  },
+  {
+   "word": "redes",
+   "start": 307.56,
+   "end": 307.84,
+   "prob": 0.998
+  },
+  {
+   "word": "y",
+   "start": 307.84,
+   "end": 308.14,
+   "prob": 0.916
+  },
+  {
+   "word": "la",
+   "start": 308.14,
+   "end": 308.24,
+   "prob": 0.985
+  },
+  {
+   "word": "vigilancia",
+   "start": 308.24,
+   "end": 308.76,
+   "prob": 0.987
+  },
+  {
+   "word": "constante",
+   "start": 308.76,
+   "end": 309.34,
+   "prob": 0.993
+  },
+  {
+   "word": "han",
+   "start": 309.34,
+   "end": 309.78,
+   "prob": 0.942
+  },
+  {
+   "word": "tenido",
+   "start": 309.78,
+   "end": 310.06,
+   "prob": 0.993
+  },
+  {
+   "word": "consecuencias",
+   "start": 310.06,
+   "end": 310.92,
+   "prob": 0.998
+  },
+  {
+   "word": "reales.",
+   "start": 310.92,
+   "end": 311.56,
+   "prob": 0.996
+  },
+  {
+   "word": "Jonghyun,",
+   "start": 311.9,
+   "end": 312.4,
+   "prob": 0.678
+  },
+  {
+   "word": "de",
+   "start": 312.74,
+   "end": 312.8,
+   "prob": 0.906
+  },
+  {
+   "word": "SHINee",
+   "start": 312.8,
+   "end": 313.2,
+   "prob": 0.837
+  },
+  {
+   "word": "en",
+   "start": 313.2,
+   "end": 313.42,
+   "prob": 0.847
+  },
+  {
+   "word": "2017.",
+   "start": 313.42,
+   "end": 314.0,
+   "prob": 0.992
+  },
+  {
+   "word": "Sully",
+   "start": 314.76,
+   "end": 315.16,
+   "prob": 0.516
+  },
+  {
+   "word": "y",
+   "start": 315.16,
+   "end": 315.46,
+   "prob": 0.989
+  },
+  {
+   "word": "Guhara",
+   "start": 315.46,
+   "end": 315.86,
+   "prob": 0.677
+  },
+  {
+   "word": "en",
+   "start": 315.86,
+   "end": 316.22,
+   "prob": 0.933
+  },
+  {
+   "word": "2019.",
+   "start": 316.22,
+   "end": 317.02,
+   "prob": 0.987
+  },
+  {
+   "word": "Tres",
+   "start": 317.68,
+   "end": 317.9,
+   "prob": 0.902
+  },
+  {
+   "word": "pérdidas",
+   "start": 317.9,
+   "end": 318.34,
+   "prob": 0.994
+  },
+  {
+   "word": "que",
+   "start": 318.34,
+   "end": 318.56,
+   "prob": 0.992
+  },
+  {
+   "word": "obligaron",
+   "start": 318.56,
+   "end": 318.98,
+   "prob": 0.989
+  },
+  {
+   "word": "a",
+   "start": 318.98,
+   "end": 319.14,
+   "prob": 0.993
+  },
+  {
+   "word": "Corea",
+   "start": 319.14,
+   "end": 319.52,
+   "prob": 0.94
+  },
+  {
+   "word": "a",
+   "start": 319.52,
+   "end": 319.68,
+   "prob": 0.992
+  },
+  {
+   "word": "mirar",
+   "start": 319.68,
+   "end": 319.96,
+   "prob": 0.995
+  },
+  {
+   "word": "de",
+   "start": 319.96,
+   "end": 320.08,
+   "prob": 0.981
+  },
+  {
+   "word": "frente",
+   "start": 320.08,
+   "end": 320.38,
+   "prob": 0.998
+  },
+  {
+   "word": "la",
+   "start": 320.38,
+   "end": 320.66,
+   "prob": 0.988
+  },
+  {
+   "word": "salud",
+   "start": 320.66,
+   "end": 320.92,
+   "prob": 0.997
+  },
+  {
+   "word": "mental",
+   "start": 320.92,
+   "end": 321.32,
+   "prob": 0.991
+  },
+  {
+   "word": "de",
+   "start": 321.32,
+   "end": 321.48,
+   "prob": 0.998
+  },
+  {
+   "word": "sus",
+   "start": 321.48,
+   "end": 321.64,
+   "prob": 0.988
+  },
+  {
+   "word": "estrellas.",
+   "start": 321.64,
+   "end": 322.2,
+   "prob": 0.991
+  },
+  {
+   "word": "El",
+   "start": 322.66,
+   "end": 322.8,
+   "prob": 0.989
+  },
+  {
+   "word": "acoso",
+   "start": 322.8,
+   "end": 323.12,
+   "prob": 0.991
+  },
+  {
+   "word": "dentro",
+   "start": 323.12,
+   "end": 323.42,
+   "prob": 0.987
+  },
+  {
+   "word": "de",
+   "start": 323.42,
+   "end": 323.66,
+   "prob": 0.999
+  },
+  {
+   "word": "los",
+   "start": 323.66,
+   "end": 323.76,
+   "prob": 0.98
+  },
+  {
+   "word": "propios",
+   "start": 323.76,
+   "end": 324.18,
+   "prob": 0.995
+  },
+  {
+   "word": "grupos",
+   "start": 324.18,
+   "end": 324.5,
+   "prob": 0.994
+  },
+  {
+   "word": "destruyó",
+   "start": 324.5,
+   "end": 325.22,
+   "prob": 0.991
+  },
+  {
+   "word": "a",
+   "start": 325.22,
+   "end": 325.38,
+   "prob": 0.989
+  },
+  {
+   "word": "Tiara",
+   "start": 325.38,
+   "end": 325.82,
+   "prob": 0.614
+  },
+  {
+   "word": "en",
+   "start": 325.82,
+   "end": 326.08,
+   "prob": 0.996
+  },
+  {
+   "word": "su",
+   "start": 326.08,
+   "end": 326.22,
+   "prob": 0.999
+  },
+  {
+   "word": "mejor",
+   "start": 326.22,
+   "end": 326.58,
+   "prob": 0.994
+  },
+  {
+   "word": "momento",
+   "start": 326.58,
+   "end": 327.0,
+   "prob": 0.997
+  },
+  {
+   "word": "y",
+   "start": 327.0,
+   "end": 327.5,
+   "prob": 0.878
+  },
+  {
+   "word": "hundió",
+   "start": 327.5,
+   "end": 327.8,
+   "prob": 0.983
+  },
+  {
+   "word": "a",
+   "start": 327.8,
+   "end": 327.96,
+   "prob": 0.99
+  },
+  {
+   "word": "April",
+   "start": 327.96,
+   "end": 328.34,
+   "prob": 0.787
+  },
+  {
+   "word": "años",
+   "start": 328.34,
+   "end": 328.78,
+   "prob": 0.399
+  },
+  {
+   "word": "después.",
+   "start": 328.78,
+   "end": 329.2,
+   "prob": 0.983
+  },
+  {
+   "word": "Y",
+   "start": 329.7,
+   "end": 329.88,
+   "prob": 0.923
+  },
+  {
+   "word": "en",
+   "start": 329.88,
+   "end": 330.0,
+   "prob": 0.939
+  },
+  {
+   "word": "2014,",
+   "start": 330.0,
+   "end": 330.56,
+   "prob": 0.983
+  },
+  {
+   "word": "el",
+   "start": 331.06,
+   "end": 331.14,
+   "prob": 0.992
+  },
+  {
+   "word": "accidente",
+   "start": 331.14,
+   "end": 331.66,
+   "prob": 0.995
+  },
+  {
+   "word": "de",
+   "start": 331.66,
+   "end": 331.76,
+   "prob": 0.632
+  },
+  {
+   "word": "Ladies",
+   "start": 331.76,
+   "end": 332.04,
+   "prob": 0.454
+  },
+  {
+   "word": "Code",
+   "start": 332.04,
+   "end": 332.4,
+   "prob": 0.629
+  },
+  {
+   "word": "en",
+   "start": 332.4,
+   "end": 332.7,
+   "prob": 0.599
+  },
+  {
+   "word": "el",
+   "start": 332.7,
+   "end": 332.8,
+   "prob": 0.987
+  },
+  {
+   "word": "que",
+   "start": 332.8,
+   "end": 332.9,
+   "prob": 0.997
+  },
+  {
+   "word": "murieron",
+   "start": 332.9,
+   "end": 333.26,
+   "prob": 0.999
+  },
+  {
+   "word": "Eunbi",
+   "start": 333.26,
+   "end": 333.78,
+   "prob": 0.393
+  },
+  {
+   "word": "y",
+   "start": 333.78,
+   "end": 334.02,
+   "prob": 0.984
+  },
+  {
+   "word": "Rice",
+   "start": 334.02,
+   "end": 334.3,
+   "prob": 0.346
+  },
+  {
+   "word": "recordó",
+   "start": 334.3,
+   "end": 335.16,
+   "prob": 0.781
+  },
+  {
+   "word": "que",
+   "start": 335.16,
+   "end": 335.28,
+   "prob": 0.998
+  },
+  {
+   "word": "detrás",
+   "start": 335.28,
+   "end": 335.64,
+   "prob": 0.962
+  },
+  {
+   "word": "de",
+   "start": 335.64,
+   "end": 335.78,
+   "prob": 0.999
+  },
+  {
+   "word": "cada",
+   "start": 335.78,
+   "end": 336.02,
+   "prob": 0.997
+  },
+  {
+   "word": "agenda",
+   "start": 336.02,
+   "end": 336.42,
+   "prob": 0.977
+  },
+  {
+   "word": "imposible",
+   "start": 336.42,
+   "end": 337.14,
+   "prob": 0.986
+  },
+  {
+   "word": "hay",
+   "start": 337.14,
+   "end": 337.48,
+   "prob": 0.73
+  },
+  {
+   "word": "personas",
+   "start": 337.48,
+   "end": 337.8,
+   "prob": 0.988
+  },
+  {
+   "word": "abotadas",
+   "start": 337.8,
+   "end": 338.54,
+   "prob": 0.871
+  },
+  {
+   "word": "viajando",
+   "start": 338.54,
+   "end": 339.12,
+   "prob": 0.995
+  },
+  {
+   "word": "de",
+   "start": 339.12,
+   "end": 339.3,
+   "prob": 0.995
+  },
+  {
+   "word": "madrugada.",
+   "start": 339.3,
+   "end": 339.82,
+   "prob": 0.995
+  },
+  {
+   "word": "Nada",
+   "start": 340.36,
+   "end": 340.62,
+   "prob": 0.989
+  },
+  {
+   "word": "de",
+   "start": 340.62,
+   "end": 340.84,
+   "prob": 0.997
+  },
+  {
+   "word": "esto",
+   "start": 340.84,
+   "end": 341.1,
+   "prob": 0.908
+  },
+  {
+   "word": "sale",
+   "start": 341.1,
+   "end": 341.5,
+   "prob": 0.958
+  },
+  {
+   "word": "en",
+   "start": 341.5,
+   "end": 341.62,
+   "prob": 0.996
+  },
+  {
+   "word": "los",
+   "start": 341.62,
+   "end": 341.74,
+   "prob": 0.985
+  },
+  {
+   "word": "videoclips,",
+   "start": 341.74,
+   "end": 342.3,
+   "prob": 0.979
+  },
+  {
+   "word": "pero",
+   "start": 342.74,
+   "end": 343.02,
+   "prob": 0.98
+  },
+  {
+   "word": "es",
+   "start": 343.02,
+   "end": 343.58,
+   "prob": 0.938
+  },
+  {
+   "word": "parte",
+   "start": 343.58,
+   "end": 343.86,
+   "prob": 0.994
+  },
+  {
+   "word": "de",
+   "start": 343.86,
+   "end": 344.06,
+   "prob": 0.998
+  },
+  {
+   "word": "la",
+   "start": 344.06,
+   "end": 344.14,
+   "prob": 0.998
+  },
+  {
+   "word": "historia.",
+   "start": 344.14,
+   "end": 344.52,
+   "prob": 0.994
+  },
+  {
+   "word": "Nivel",
+   "start": 345.02,
+   "end": 345.34,
+   "prob": 0.761
+  },
+  {
+   "word": "9,",
+   "start": 345.34,
+   "end": 345.74,
+   "prob": 0.791
+  },
+  {
+   "word": "el",
+   "start": 346.24,
+   "end": 346.4,
+   "prob": 0.329
+  },
+  {
+   "word": "fondo.",
+   "start": 346.4,
+   "end": 346.82,
+   "prob": 0.587
+  },
+  {
+   "word": "Aquí",
+   "start": 347.44,
+   "end": 347.78,
+   "prob": 0.963
+  },
+  {
+   "word": "vive",
+   "start": 347.78,
+   "end": 348.06,
+   "prob": 0.986
+  },
+  {
+   "word": "el",
+   "start": 348.06,
+   "end": 348.32,
+   "prob": 0.81
+  },
+  {
+   "word": "Lost",
+   "start": 348.32,
+   "end": 348.58,
+   "prob": 0.838
+  },
+  {
+   "word": "Media.",
+   "start": 348.58,
+   "end": 348.9,
+   "prob": 0.971
+  },
+  {
+   "word": "Videoclips",
+   "start": 349.38,
+   "end": 349.98,
+   "prob": 0.984
+  },
+  {
+   "word": "que",
+   "start": 349.98,
+   "end": 350.18,
+   "prob": 0.987
+  },
+  {
+   "word": "nunca",
+   "start": 350.18,
+   "end": 350.5,
+   "prob": 0.996
+  },
+  {
+   "word": "se",
+   "start": 350.5,
+   "end": 350.72,
+   "prob": 0.999
+  },
+  {
+   "word": "publicaron.",
+   "start": 350.72,
+   "end": 351.28,
+   "prob": 0.999
+  },
+  {
+   "word": "Demos",
+   "start": 351.7,
+   "end": 351.88,
+   "prob": 0.839
+  },
+  {
+   "word": "filtradas",
+   "start": 351.88,
+   "end": 352.38,
+   "prob": 0.841
+  },
+  {
+   "word": "que",
+   "start": 352.38,
+   "end": 352.58,
+   "prob": 0.991
+  },
+  {
+   "word": "las",
+   "start": 352.58,
+   "end": 352.74,
+   "prob": 0.995
+  },
+  {
+   "word": "agencias",
+   "start": 352.74,
+   "end": 353.1,
+   "prob": 0.997
+  },
+  {
+   "word": "borran",
+   "start": 353.1,
+   "end": 353.6,
+   "prob": 0.981
+  },
+  {
+   "word": "en",
+   "start": 353.6,
+   "end": 353.78,
+   "prob": 0.987
+  },
+  {
+   "word": "horas.",
+   "start": 353.78,
+   "end": 354.02,
+   "prob": 0.974
+  },
+  {
+   "word": "Grupos",
+   "start": 354.52,
+   "end": 354.8,
+   "prob": 0.965
+  },
+  {
+   "word": "Nugu",
+   "start": 354.8,
+   "end": 355.22,
+   "prob": 0.536
+  },
+  {
+   "word": "que",
+   "start": 355.22,
+   "end": 355.42,
+   "prob": 0.972
+  },
+  {
+   "word": "debutaron",
+   "start": 355.42,
+   "end": 355.98,
+   "prob": 0.953
+  },
+  {
+   "word": "y",
+   "start": 355.98,
+   "end": 356.14,
+   "prob": 0.99
+  },
+  {
+   "word": "desaparecieron",
+   "start": 356.14,
+   "end": 356.86,
+   "prob": 0.983
+  },
+  {
+   "word": "sin",
+   "start": 356.86,
+   "end": 357.1,
+   "prob": 0.993
+  },
+  {
+   "word": "dejar",
+   "start": 357.1,
+   "end": 357.48,
+   "prob": 0.997
+  },
+  {
+   "word": "rastro.",
+   "start": 357.48,
+   "end": 357.96,
+   "prob": 0.995
+  },
+  {
+   "word": "Bestie,",
+   "start": 358.44,
+   "end": 358.96,
+   "prob": 0.851
+  },
+  {
+   "word": "cuyo",
+   "start": 359.24,
+   "end": 359.48,
+   "prob": 0.933
+  },
+  {
+   "word": "sello",
+   "start": 359.48,
+   "end": 359.74,
+   "prob": 0.903
+  },
+  {
+   "word": "quebró",
+   "start": 359.74,
+   "end": 360.06,
+   "prob": 0.974
+  },
+  {
+   "word": "en",
+   "start": 360.06,
+   "end": 360.14,
+   "prob": 0.994
+  },
+  {
+   "word": "2018",
+   "start": 360.14,
+   "end": 360.76,
+   "prob": 0.987
+  },
+  {
+   "word": "y",
+   "start": 360.76,
+   "end": 361.24,
+   "prob": 0.933
+  },
+  {
+   "word": "nunca",
+   "start": 361.24,
+   "end": 361.62,
+   "prob": 0.988
+  },
+  {
+   "word": "más",
+   "start": 361.62,
+   "end": 361.98,
+   "prob": 0.951
+  },
+  {
+   "word": "se",
+   "start": 361.98,
+   "end": 362.1,
+   "prob": 0.965
+  },
+  {
+   "word": "supo",
+   "start": 362.1,
+   "end": 362.34,
+   "prob": 0.986
+  },
+  {
+   "word": "de",
+   "start": 362.34,
+   "end": 362.5,
+   "prob": 0.996
+  },
+  {
+   "word": "ellas.",
+   "start": 362.5,
+   "end": 362.72,
+   "prob": 0.996
+  },
+  {
+   "word": "WhatsApp,",
+   "start": 362.72,
+   "end": 363.72,
+   "prob": 0.212
+  },
+  {
+   "word": "que",
+   "start": 364.14,
+   "end": 364.14,
+   "prob": 0.973
+  },
+  {
+   "word": "terminó",
+   "start": 364.14,
+   "end": 364.6,
+   "prob": 0.989
+  },
+  {
+   "word": "en",
+   "start": 364.6,
+   "end": 364.7,
+   "prob": 0.991
+  },
+  {
+   "word": "demandas.",
+   "start": 364.7,
+   "end": 365.2,
+   "prob": 0.98
+  },
+  {
+   "word": "Cientos",
+   "start": 365.62,
+   "end": 366.04,
+   "prob": 0.939
+  },
+  {
+   "word": "de",
+   "start": 366.04,
+   "end": 366.24,
+   "prob": 0.999
+  },
+  {
+   "word": "grupos",
+   "start": 366.24,
+   "end": 366.5,
+   "prob": 0.997
+  },
+  {
+   "word": "que",
+   "start": 366.5,
+   "end": 366.72,
+   "prob": 0.993
+  },
+  {
+   "word": "entrenaron",
+   "start": 366.72,
+   "end": 367.12,
+   "prob": 0.982
+  },
+  {
+   "word": "años",
+   "start": 367.12,
+   "end": 367.58,
+   "prob": 0.972
+  },
+  {
+   "word": "para",
+   "start": 367.58,
+   "end": 367.88,
+   "prob": 0.982
+  },
+  {
+   "word": "una",
+   "start": 367.88,
+   "end": 368.1,
+   "prob": 0.993
+  },
+  {
+   "word": "sola",
+   "start": 368.1,
+   "end": 368.46,
+   "prob": 0.983
+  },
+  {
+   "word": "canción.",
+   "start": 368.46,
+   "end": 368.9,
+   "prob": 0.997
+  },
+  {
+   "word": "Y",
+   "start": 369.48,
+   "end": 369.56,
+   "prob": 0.953
+  },
+  {
+   "word": "casos",
+   "start": 369.56,
+   "end": 369.8,
+   "prob": 0.993
+  },
+  {
+   "word": "que",
+   "start": 369.8,
+   "end": 370.02,
+   "prob": 0.996
+  },
+  {
+   "word": "siguen",
+   "start": 370.02,
+   "end": 370.34,
+   "prob": 0.996
+  },
+  {
+   "word": "sin",
+   "start": 370.34,
+   "end": 370.54,
+   "prob": 0.99
+  },
+  {
+   "word": "resolverse",
+   "start": 370.54,
+   "end": 371.08,
+   "prob": 0.743
+  },
+  {
+   "word": "del",
+   "start": 371.08,
+   "end": 371.34,
+   "prob": 0.992
+  },
+  {
+   "word": "todo,",
+   "start": 371.34,
+   "end": 371.62,
+   "prob": 0.992
+  },
+  {
+   "word": "enterrados",
+   "start": 372.02,
+   "end": 372.48,
+   "prob": 0.993
+  },
+  {
+   "word": "entre",
+   "start": 372.48,
+   "end": 372.78,
+   "prob": 0.991
+  },
+  {
+   "word": "rumores",
+   "start": 372.78,
+   "end": 373.32,
+   "prob": 0.997
+  },
+  {
+   "word": "y",
+   "start": 373.32,
+   "end": 373.56,
+   "prob": 0.982
+  },
+  {
+   "word": "archivos",
+   "start": 373.56,
+   "end": 374.0,
+   "prob": 0.995
+  },
+  {
+   "word": "borrados.",
+   "start": 374.0,
+   "end": 374.46,
+   "prob": 0.989
+  },
+  {
+   "word": "Este",
+   "start": 375.12,
+   "end": 375.4,
+   "prob": 0.954
+  },
+  {
+   "word": "es",
+   "start": 375.4,
+   "end": 375.62,
+   "prob": 0.993
+  },
+  {
+   "word": "el",
+   "start": 375.62,
+   "end": 375.76,
+   "prob": 0.992
+  },
+  {
+   "word": "fondo",
+   "start": 375.76,
+   "end": 376.12,
+   "prob": 0.82
+  },
+  {
+   "word": "del",
+   "start": 376.12,
+   "end": 376.34,
+   "prob": 0.61
+  },
+  {
+   "word": "iceberg,",
+   "start": 376.34,
+   "end": 376.56,
+   "prob": 0.894
+  },
+  {
+   "word": "lo",
+   "start": 377.1,
+   "end": 377.18,
+   "prob": 0.992
+  },
+  {
+   "word": "que",
+   "start": 377.18,
+   "end": 377.26,
+   "prob": 0.998
+  },
+  {
+   "word": "la",
+   "start": 377.26,
+   "end": 377.4,
+   "prob": 0.997
+  },
+  {
+   "word": "industria",
+   "start": 377.4,
+   "end": 377.82,
+   "prob": 0.998
+  },
+  {
+   "word": "no",
+   "start": 377.82,
+   "end": 378.08,
+   "prob": 0.993
+  },
+  {
+   "word": "quiere",
+   "start": 378.08,
+   "end": 378.34,
+   "prob": 0.994
+  },
+  {
+   "word": "que",
+   "start": 378.34,
+   "end": 378.52,
+   "prob": 0.996
+  },
+  {
+   "word": "veas",
+   "start": 378.52,
+   "end": 378.86,
+   "prob": 0.995
+  },
+  {
+   "word": "y",
+   "start": 378.86,
+   "end": 379.2,
+   "prob": 0.805
+  },
+  {
+   "word": "lo",
+   "start": 379.2,
+   "end": 379.3,
+   "prob": 0.988
+  },
+  {
+   "word": "que",
+   "start": 379.3,
+   "end": 379.4,
+   "prob": 0.998
+  },
+  {
+   "word": "los",
+   "start": 379.4,
+   "end": 379.56,
+   "prob": 0.991
+  },
+  {
+   "word": "fans",
+   "start": 379.56,
+   "end": 379.8,
+   "prob": 0.984
+  },
+  {
+   "word": "se",
+   "start": 379.8,
+   "end": 380.12,
+   "prob": 0.985
+  },
+  {
+   "word": "niegan",
+   "start": 380.12,
+   "end": 380.54,
+   "prob": 0.989
+  },
+  {
+   "word": "a",
+   "start": 380.54,
+   "end": 380.68,
+   "prob": 0.992
+  },
+  {
+   "word": "olvidar.",
+   "start": 380.68,
+   "end": 381.06,
+   "prob": 0.997
+  },
+  {
+   "word": "Ahora",
+   "start": 381.6,
+   "end": 381.86,
+   "prob": 0.98
+  },
+  {
+   "word": "dime",
+   "start": 381.86,
+   "end": 382.1,
+   "prob": 0.979
+  },
+  {
+   "word": "en",
+   "start": 382.1,
+   "end": 382.26,
+   "prob": 0.989
+  },
+  {
+   "word": "los",
+   "start": 382.26,
+   "end": 382.32,
+   "prob": 0.994
+  },
+  {
+   "word": "comentarios,",
+   "start": 382.32,
+   "end": 382.76,
+   "prob": 0.998
+  },
+  {
+   "word": "hasta",
+   "start": 383.3,
+   "end": 383.52,
+   "prob": 0.746
+  },
+  {
+   "word": "qué",
+   "start": 383.52,
+   "end": 383.78,
+   "prob": 0.283
+  },
+  {
+   "word": "nivel",
+   "start": 383.78,
+   "end": 384.1,
+   "prob": 0.998
+  },
+  {
+   "word": "llegaste",
+   "start": 384.1,
+   "end": 384.54,
+   "prob": 0.987
+  },
+  {
+   "word": "tú.",
+   "start": 384.54,
+   "end": 384.78,
+   "prob": 0.917
+  },
+  {
+   "word": "Si",
+   "start": 385.32,
+   "end": 385.44,
+   "prob": 0.986
+  },
+  {
+   "word": "te",
+   "start": 385.44,
+   "end": 385.56,
+   "prob": 0.998
+  },
+  {
+   "word": "gusta",
+   "start": 385.56,
+   "end": 385.78,
+   "prob": 0.995
+  },
+  {
+   "word": "este",
+   "start": 385.78,
+   "end": 386.0,
+   "prob": 0.987
+  },
+  {
+   "word": "formato,",
+   "start": 386.0,
+   "end": 386.44,
+   "prob": 0.998
+  },
+  {
+   "word": "el",
+   "start": 386.82,
+   "end": 386.9,
+   "prob": 0.985
+  },
+  {
+   "word": "próximo",
+   "start": 386.9,
+   "end": 387.14,
+   "prob": 0.997
+  },
+  {
+   "word": "iceberg",
+   "start": 387.14,
+   "end": 387.7,
+   "prob": 0.992
+  },
+  {
+   "word": "puede",
+   "start": 387.7,
+   "end": 387.96,
+   "prob": 0.983
+  },
+  {
+   "word": "ser",
+   "start": 387.96,
+   "end": 388.22,
+   "prob": 0.993
+  },
+  {
+   "word": "el",
+   "start": 388.22,
+   "end": 388.32,
+   "prob": 0.995
+  },
+  {
+   "word": "de",
+   "start": 388.32,
+   "end": 388.4,
+   "prob": 0.996
+  },
+  {
+   "word": "los",
+   "start": 388.4,
+   "end": 388.52,
+   "prob": 0.921
+  },
+  {
+   "word": "solistas.",
+   "start": 388.52,
+   "end": 388.96,
+   "prob": 0.983
+  },
+  {
+   "word": "Suscríbete,",
+   "start": 389.56,
+   "end": 390.1,
+   "prob": 0.983
+  },
+  {
+   "word": "porque",
+   "start": 390.4,
+   "end": 390.62,
+   "prob": 0.896
+  },
+  {
+   "word": "seguimos",
+   "start": 390.62,
+   "end": 391.18,
+   "prob": 0.992
+  },
+  {
+   "word": "bajando.",
+   "start": 391.18,
+   "end": 391.68,
+   "prob": 0.997
+  }
+ ],
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 5.4,
+   "text": " Todo el mundo conoce la punta del iceberg, los estadios llenos, los records, las canciones"
+  },
+  {
+   "start": 5.4,
+   "end": 10.16,
+   "text": " que suenan en todo el planeta, pero el kpop es mucho más profundo que eso."
+  },
+  {
+   "start": 10.76,
+   "end": 15.72,
+   "text": " Hoy vamos a bajar nivel por nivel, desde lo que todos conocen hasta lo que casi nadie"
+  },
+  {
+   "start": 15.72,
+   "end": 16.7,
+   "text": " se atreve a contar."
+  },
+  {
+   "start": 17.32,
+   "end": 22.1,
+   "text": " Agárrate, porque el agua se pone fría, nivel 1, la superficie."
+  },
+  {
+   "start": 22.5,
+   "end": 27.48,
+   "text": " Esto es lo que ve cualquiera que enciende la televisión, BTS, el grupo que llenó"
+  },
+  {
+   "start": 27.48,
+   "end": 32.42,
+   "text": " estadios en tres continentes y llevó el coreano a lo más alto de las listas mundiales."
+  },
+  {
+   "start": 32.86,
+   "end": 37.42,
+   "text": " Blackpink, con coachela, moda de lujo y miles de millones de reproducciones."
+  },
+  {
+   "start": 37.88,
+   "end": 42.64,
+   "text": " Twice, Stray Kids y Seventeen, máquinas de ventas y giras mundiales."
+  },
+  {
+   "start": 42.96,
+   "end": 48.42,
+   "text": " Isai, el hombre que en 2012 rompió internet con Gangnam Style y abrió la puerta para"
+  },
+  {
+   "start": 48.42,
+   "end": 49.32,
+   "text": " todos los demás."
+  },
+  {
+   "start": 49.88,
+   "end": 54.78,
+   "text": " Si solo conoces este nivel, conoces la foto, pero la foto es solo la punta."
+  },
+  {
+   "start": 54.78,
+   "end": 57.84,
+   "text": " Nivel 2, justo bajo la superficie."
+  },
+  {
+   "start": 58.22,
+   "end": 60.48,
+   "text": " Aquí viven los grupos que dominan el presente."
+  },
+  {
+   "start": 61.14,
+   "end": 64.34,
+   "text": " Aespa, con su concepto de avatares y mundos virtuales."
+  },
+  {
+   "start": 64.7,
+   "end": 69.56,
+   "text": " New Jeans, que cambió el sonido del kpop con canciones cortas y estética y dosca."
+  },
+  {
+   "start": 70.08,
+   "end": 73.14,
+   "text": " I've y Leceraphim, reinas de las listas coreanas."
+  },
+  {
+   "start": 73.7,
+   "end": 79.82,
+   "text": " En Hypen, TXT, Itzy y G Idol, que llenan arenas en Asia, América y Europa."
+  },
+  {
+   "start": 80.32,
+   "end": 81.48,
+   "text": " Son famosos, sí."
+  },
+  {
+   "start": 81.48,
+   "end": 85.2,
+   "text": " Pero todavía hay millones de personas que no saben ni sus nombres."
+  },
+  {
+   "start": 85.66,
+   "end": 87.82,
+   "text": " Y eso que apenas hemos empezado a bajar."
+  },
+  {
+   "start": 88.12,
+   "end": 91.14,
+   "text": " Nivel 3, lo que conocen los fans de verdad."
+  },
+  {
+   "start": 91.7,
+   "end": 97.6,
+   "text": " EXO, los reyes de la tercera generación, con ventas millonarias y el legendario Growl."
+  },
+  {
+   "start": 97.76,
+   "end": 101.0,
+   "text": " Red Velvet, con su doble concepto dulce y oscuro."
+  },
+  {
+   "start": 101.54,
+   "end": 106.32,
+   "text": " NCT, el proyecto infinito de SM con subunidades en varios países."
+  },
+  {
+   "start": 106.96,
+   "end": 110.5,
+   "text": " Got7, que dejó su agencia y se quedó con su propio nombre."
+  },
+  {
+   "start": 110.5,
+   "end": 114.24,
+   "text": " Mamamoo, las voces más respetadas de la industria."
+  },
+  {
+   "start": 114.64,
+   "end": 120.1,
+   "text": " ATEEZ, Enmix, Rise y Baby Monster, la nueva ola que ya compite con los grandes."
+  },
+  {
+   "start": 120.8,
+   "end": 125.56,
+   "text": " Si llegaste hasta aquí, ya no eres un espectador casual, eres parte del fandom."
+  },
+  {
+   "start": 126.06,
+   "end": 130.26,
+   "text": " Nivel 4, las leyendas, los que construyeron todo esto."
+  },
+  {
+   "start": 130.86,
+   "end": 136.12,
+   "text": " Big Bang, los reyes originales, con G Dragon como el primer idol autor total."
+  },
+  {
+   "start": 136.12,
+   "end": 141.68,
+   "text": " Girls Generation, el grupo de la nación, cuyo G cambió la historia en 2009."
+  },
+  {
+   "start": 142.26,
+   "end": 144.88,
+   "text": " Super Junior, pioneros del fandom global."
+  },
+  {
+   "start": 145.36,
+   "end": 147.7,
+   "text": " SHINee, los príncipes del escenario."
+  },
+  {
+   "start": 148.7,
+   "end": 152.82,
+   "text": " 2NE1, las reinas que rompieron el molde de la idol perfecta."
+  },
+  {
+   "start": 153.28,
+   "end": 156.5,
+   "text": " Wonder Girls, las primeras en entrar al Billboard Hot 100."
+  },
+  {
+   "start": 157.38,
+   "end": 159.62,
+   "text": " TVXQ, los dioses del este."
+  },
+  {
+   "start": 160.16,
+   "end": 164.6,
+   "text": " Iboa, la artista que abrió Japón para el K-pop cuando nadie más podía."
+  },
+  {
+   "start": 164.6,
+   "end": 167.74,
+   "text": " Sin ellos, nada de lo de arriba existiría."
+  },
+  {
+   "start": 168.08,
+   "end": 170.28,
+   "text": " Nivel 5, el sistema trainee."
+  },
+  {
+   "start": 170.92,
+   "end": 172.9,
+   "text": " Aquí el agua ya está fría."
+  },
+  {
+   "start": 173.44,
+   "end": 177.62,
+   "text": " Antes de debutar, un idol pasa años dentro de una fábrica de estrellas."
+  },
+  {
+   "start": 177.96,
+   "end": 181.4,
+   "text": " Audiciones con miles de aspirantes para unos pocos puestos."
+  },
+  {
+   "start": 181.88,
+   "end": 184.4,
+   "text": " Jornadas de entrenamiento de 10, 12 horas."
+  },
+  {
+   "start": 184.8,
+   "end": 187.4,
+   "text": " Canto, baile, idiomas, modales."
+  },
+  {
+   "start": 187.92,
+   "end": 193.0,
+   "text": " Dietas controladas, peso vigilado, dormitorios compartidos y una regla de oro."
+  },
+  {
+   "start": 193.0,
+   "end": 194.5,
+   "text": " Nada de parejas."
+  },
+  {
+   "start": 195.0,
+   "end": 196.52,
+   "text": " La mayoría nunca debutan."
+  },
+  {
+   "start": 196.88,
+   "end": 201.62,
+   "text": " Entran a los 11, 12, 13 años y solo una fracción llega al escenario."
+  },
+  {
+   "start": 202.18,
+   "end": 206.78,
+   "text": " Lo que ves en 3 minutos de videoclip costó años de vida que nadie grabó."
+  },
+  {
+   "start": 207.08,
+   "end": 208.82,
+   "text": " Nivel 6, la deuda."
+  },
+  {
+   "start": 209.56,
+   "end": 211.48,
+   "text": " Debutar no significa ganar dinero."
+  },
+  {
+   "start": 211.94,
+   "end": 213.74,
+   "text": " Significa empezar a pagar."
+  },
+  {
+   "start": 214.34,
+   "end": 218.3,
+   "text": " Las agencias descuentan de las ganancias del artista los años de entrenamiento,"
+  },
+  {
+   "start": 218.68,
+   "end": 221.48,
+   "text": " la ropa, los videoclips, hasta las cirugías."
+  },
+  {
+   "start": 221.48,
+   "end": 227.86,
+   "text": " En 2009, 3 miembros de TVXQ demandaron a su agencia por contratos de 13 años"
+  },
+  {
+   "start": 227.86,
+   "end": 232.14,
+   "text": " que la prensa coreana llamó, sin metáforas, contratos esclavos."
+  },
+  {
+   "start": 232.68,
+   "end": 235.94,
+   "text": " El escándalo obligó a limitar los contratos a 7 años."
+  },
+  {
+   "start": 236.44,
+   "end": 239.46,
+   "text": " De ahí, nació la famosa maldición de los 7 años,"
+  },
+  {
+   "start": 239.92,
+   "end": 242.54,
+   "text": " el momento en que la mayoría de los grupos se separa."
+  },
+  {
+   "start": 242.8,
+   "end": 247.98,
+   "text": " Y las salidas forzadas, como la de Jessica de Girls Generation o la de Wonho de Monster X,"
+  },
+  {
+   "start": 248.28,
+   "end": 250.68,
+   "text": " mostraron que ni siquiera el éxito te protege."
+  },
+  {
+   "start": 250.68,
+   "end": 253.74,
+   "text": " Nivel 7, los escándalos."
+  },
+  {
+   "start": 253.84,
+   "end": 259.44,
+   "text": " En 2019 se descubrió que los votos del programa Produce 101 habían sido manipulados."
+  },
+  {
+   "start": 259.86,
+   "end": 264.1,
+   "text": " Productores alteraron los resultados finales y destruyeron la carrera de aprendices"
+  },
+  {
+   "start": 264.1,
+   "end": 266.34,
+   "text": " que habían ganado su puesto limpiamente."
+  },
+  {
+   "start": 266.8,
+   "end": 270.08,
+   "text": " El grupo X1 se disolvió a los 5 meses de debutar."
+  },
+  {
+   "start": 270.42,
+   "end": 273.8,
+   "text": " El Sahaegi, la compra masiva de álbumes para inflar listas,"
+  },
+  {
+   "start": 274.08,
+   "end": 276.14,
+   "text": " lleva décadas siendo un secreto a voces."
+  },
+  {
+   "start": 276.14,
+   "end": 280.8,
+   "text": " Y en 2019, el caso Burning Sun destapó una red de corrupción,"
+  },
+  {
+   "start": 281.12,
+   "end": 284.32,
+   "text": " sobornos y cámaras ocultas alrededor de un club de Gangnam"
+  },
+  {
+   "start": 284.32,
+   "end": 287.26,
+   "text": " que salpicó a idols, empresarios y policías."
+  },
+  {
+   "start": 287.74,
+   "end": 291.28,
+   "text": " Sumale las Sahaegi, fans que acosan a los artistas en sus casas"
+  },
+  {
+   "start": 291.28,
+   "end": 295.9,
+   "text": " y a Dispatch, el medio que convierte la vida privada de los idols en espectáculo."
+  },
+  {
+   "start": 296.32,
+   "end": 299.6,
+   "text": " Aquí, el iceberg ya no es música, es poder."
+  },
+  {
+   "start": 300.02,
+   "end": 302.26,
+   "text": " Nivel 8, el costo humano."
+  },
+  {
+   "start": 302.92,
+   "end": 304.68,
+   "text": " Este es el nivel más duro."
+  },
+  {
+   "start": 304.68,
+   "end": 309.34,
+   "text": " La presión por la perfección, el acoso en redes y la vigilancia constante"
+  },
+  {
+   "start": 309.34,
+   "end": 311.56,
+   "text": " han tenido consecuencias reales."
+  },
+  {
+   "start": 311.9,
+   "end": 314.0,
+   "text": " Jonghyun, de SHINee en 2017."
+  },
+  {
+   "start": 314.76,
+   "end": 317.02,
+   "text": " Sully y Guhara en 2019."
+  },
+  {
+   "start": 317.68,
+   "end": 322.2,
+   "text": " Tres pérdidas que obligaron a Corea a mirar de frente la salud mental de sus estrellas."
+  },
+  {
+   "start": 322.66,
+   "end": 327.0,
+   "text": " El acoso dentro de los propios grupos destruyó a Tiara en su mejor momento"
+  },
+  {
+   "start": 327.0,
+   "end": 329.2,
+   "text": " y hundió a April años después."
+  },
+  {
+   "start": 329.7,
+   "end": 334.3,
+   "text": " Y en 2014, el accidente de Ladies Code en el que murieron Eunbi y Rice"
+  },
+  {
+   "start": 334.3,
+   "end": 337.14,
+   "text": " recordó que detrás de cada agenda imposible"
+  },
+  {
+   "start": 337.14,
+   "end": 339.82,
+   "text": " hay personas abotadas viajando de madrugada."
+  },
+  {
+   "start": 340.36,
+   "end": 344.52,
+   "text": " Nada de esto sale en los videoclips, pero es parte de la historia."
+  },
+  {
+   "start": 345.02,
+   "end": 346.82,
+   "text": " Nivel 9, el fondo."
+  },
+  {
+   "start": 347.44,
+   "end": 348.9,
+   "text": " Aquí vive el Lost Media."
+  },
+  {
+   "start": 349.38,
+   "end": 351.28,
+   "text": " Videoclips que nunca se publicaron."
+  },
+  {
+   "start": 351.7,
+   "end": 354.02,
+   "text": " Demos filtradas que las agencias borran en horas."
+  },
+  {
+   "start": 354.52,
+   "end": 357.96,
+   "text": " Grupos Nugu que debutaron y desaparecieron sin dejar rastro."
+  },
+  {
+   "start": 358.44,
+   "end": 362.72,
+   "text": " Bestie, cuyo sello quebró en 2018 y nunca más se supo de ellas."
+  },
+  {
+   "start": 362.72,
+   "end": 365.2,
+   "text": " WhatsApp, que terminó en demandas."
+  },
+  {
+   "start": 365.62,
+   "end": 368.9,
+   "text": " Cientos de grupos que entrenaron años para una sola canción."
+  },
+  {
+   "start": 369.48,
+   "end": 374.46,
+   "text": " Y casos que siguen sin resolverse del todo, enterrados entre rumores y archivos borrados."
+  },
+  {
+   "start": 375.12,
+   "end": 376.56,
+   "text": " Este es el fondo del iceberg,"
+  },
+  {
+   "start": 377.1,
+   "end": 381.06,
+   "text": " lo que la industria no quiere que veas y lo que los fans se niegan a olvidar."
+  },
+  {
+   "start": 381.6,
+   "end": 384.78,
+   "text": " Ahora dime en los comentarios, hasta qué nivel llegaste tú."
+  },
+  {
+   "start": 385.32,
+   "end": 388.96,
+   "text": " Si te gusta este formato, el próximo iceberg puede ser el de los solistas."
+  },
+  {
+   "start": 389.56,
+   "end": 391.68,
+   "text": " Suscríbete, porque seguimos bajando."
+  }
+ ],
+ "language": "es",
+ "duration": 391.9004375
+}

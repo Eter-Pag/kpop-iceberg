@@ -256,10 +256,14 @@ const Subtitulos: React.FC<{ segmento: Segmento; color: string; desdeFrame?: num
 }) => {
   const frame = useCurrentFrame();
   if (frame < desdeFrame) return null;
-  const palabras = segmento.texto.split(/\s+/).filter(Boolean);
-  const totalFrames = Math.max(1, Math.round(segmento.duracionSeg * FPS));
-  const porPalabra = totalFrames / palabras.length;
-  const indice = Math.min(palabras.length - 1, Math.floor(frame / porPalabra));
+  // Tiempos exactos por palabra medidos con Whisper sobre la narración.
+  const palabras = segmento.palabras.map((p) => p.t);
+  const t = frame / FPS;
+  let indice = 0;
+  for (let i = 0; i < segmento.palabras.length; i++) {
+    if (segmento.palabras[i].inicio <= t) indice = i;
+    else break;
+  }
   const grupo = 5;
   const inicioGrupo = Math.floor(indice / grupo) * grupo;
   const visibles = palabras.slice(inicioGrupo, inicioGrupo + grupo);
