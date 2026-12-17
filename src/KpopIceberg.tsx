@@ -15,7 +15,11 @@ import { ESCENAS, FPS, type Escena, type Segmento } from "./escenas";
 
 const ChartIntro: React.FC = () => {
   const frame = useCurrentFrame();
-  const y = interpolate(frame, [0, 8 * FPS], [40, -1080], { extrapolateRight: "clamp" });
+  // La imagen del iceberg es 16:9 y llena TODA la pantalla, con un
+  // zoom lento durante los 8 s de la intro.
+  const zoom = interpolate(frame, [0, 8 * FPS], [1.0, 1.07], {
+    extrapolateRight: "clamp",
+  });
   const opacidad = interpolate(frame, [7.2 * FPS, 8 * FPS], [1, 0], {
     extrapolateLeft: "clamp",
     extrapolateRight: "clamp",
@@ -23,34 +27,49 @@ const ChartIntro: React.FC = () => {
   const pop = spring({ frame: frame - 20, fps: FPS, config: { damping: 120 } });
   const escala = interpolate(pop, [0, 1], [0.6, 1]);
   return (
-    <AbsoluteFill style={{ backgroundColor: "#04101f", opacity: opacidad }}>
+    <AbsoluteFill style={{ backgroundColor: "#04101f", opacity: opacidad, overflow: "hidden" }}>
       <Img
         src={staticFile("iceberg-chart.png")}
         style={{
-          width: 860,
-          height: 1529,
+          width: 1920,
+          height: 1080,
           position: "absolute",
-          left: 530,
-          top: y,
+          left: 0,
+          top: 0,
           objectFit: "cover",
+          transform: `scale(${zoom})`,
+        }}
+      />
+      <AbsoluteFill
+        style={{
+          background:
+            "linear-gradient(to top, rgba(2,8,20,0.75) 0%, rgba(2,8,20,0) 30%)",
         }}
       />
       <div
         style={{
           position: "absolute",
-          left: 0,
-          right: 0,
-          bottom: 90,
-          textAlign: "center",
-          color: "#ffffff",
-          fontFamily: "Arial, Helvetica, sans-serif",
-          fontSize: 58,
-          fontWeight: 800,
-          textShadow: "0 3px 14px rgba(0,0,0,0.8)",
-          transform: `scale(${escala})`,
+          right: 56,
+          top: 44,
+          display: "flex",
+          justifyContent: "flex-end",
         }}
       >
-        Hoy bajamos hasta el fondo
+        <div
+          style={{
+            color: "#ffffff",
+            fontFamily: "Arial, Helvetica, sans-serif",
+            fontSize: 60,
+            fontWeight: 800,
+            textShadow: "0 3px 14px rgba(0,0,0,0.8)",
+            backgroundColor: "rgba(2,8,20,0.6)",
+            borderRadius: 999,
+            padding: "16px 44px",
+            transform: `scale(${escala})`,
+          }}
+        >
+          Hoy bajamos hasta el fondo
+        </div>
       </div>
     </AbsoluteFill>
   );
@@ -226,8 +245,13 @@ const EtiquetaSegmento: React.FC<{ texto: string; color: string }> = ({ texto, c
   );
 };
 
-const Subtitulos: React.FC<{ segmento: Segmento; color: string }> = ({ segmento, color }) => {
+const Subtitulos: React.FC<{ segmento: Segmento; color: string; desdeFrame?: number }> = ({
+  segmento,
+  color,
+  desdeFrame = 0,
+}) => {
   const frame = useCurrentFrame();
+  if (frame < desdeFrame) return null;
   const palabras = segmento.texto.split(/\s+/).filter(Boolean);
   const totalFrames = Math.max(1, Math.round(segmento.duracionSeg * FPS));
   const porPalabra = totalFrames / palabras.length;
@@ -321,14 +345,30 @@ const EscenaComp: React.FC<{ escena: Escena }> = ({ escena }) => {
         return (
           <Sequence key={i} from={desde} durationInFrames={dur}>
             <Toma segmento={seg} indice={i} nivel={escena.nivel} />
-            <EtiquetaSegmento texto={seg.etiqueta} color={escena.color} />
-            <Subtitulos segmento={seg} color={escena.color} />
+            {escena.nivel === 0 ? (
+              <Sequence from={8 * FPS}>
+                <EtiquetaSegmento texto={seg.etiqueta} color={escena.color} />
+              </Sequence>
+            ) : (
+              <EtiquetaSegmento texto={seg.etiqueta} color={escena.color} />
+            )}
+            <Subtitulos
+              segmento={seg}
+              color={escena.color}
+              desdeFrame={escena.nivel === 0 ? 8 * FPS : 0}
+            />
           </Sequence>
         );
       })}
       {escena.nivel === 0 ? <ChartIntro /> : null}
       {escena.nivel > 0 ? <SplashNivel escena={escena} /> : null}
-      <Ficha escena={escena} />
+      {escena.nivel === 0 ? (
+        <Sequence from={8 * FPS}>
+          <Ficha escena={escena} />
+        </Sequence>
+      ) : (
+        <Ficha escena={escena} />
+      )}
       {escena.nivel > 0 ? <Medidor nivel={escena.nivel} /> : null}
     </AbsoluteFill>
   );
